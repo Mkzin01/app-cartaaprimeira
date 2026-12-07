@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Carta à Primeira · Simulador do Código</title>
+  <meta name="description" content="Simulador do exame de código da carta de condução em Portugal: exame de 30 perguntas, treino por tema, revisão de erros e progresso.">
+  <meta name="theme-color" content="#1E4FD8">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Carta à Primeira">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <button class="topbar-back" id="btn-voltar" aria-label="Voltar" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <a class="brand" href="#/" aria-label="Carta à Primeira, início">
+      <span class="brand-1">Carta à</span> <span class="brand-2">Primeira</span>
+    </a>
+    <div class="topbar-extra" id="topbar-extra"></div>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <div class="loading">A carregar perguntas…</div>
+  </main>
+
+  <nav class="tabbar" id="tabbar" aria-label="Navegação principal">
+    <a href="#/" data-tab="inicio"><span aria-hidden="true">🏠</span>Início</a>
+    <a href="#/exame" data-tab="exame"><span aria-hidden="true">📝</span>Exame</a>
+    <a href="#/treino" data-tab="treino"><span aria-hidden="true">🎯</span>Treino</a>
+    <a href="#/revisao" data-tab="revisao"><span aria-hidden="true">🔁</span>Erros<b class="tab-badge" id="tab-badge" hidden></b></a>
+    <a href="#/progresso" data-tab="progresso"><span aria-hidden="true">📊</span>Progresso</a>
+  </nav>
+
+  <dialog id="modal" class="modal">
+    <form method="dialog">
+      <h2 id="modal-titulo"></h2>
+      <p id="modal-texto"></p>
+      <div class="modal-acoes">
+        <button value="cancelar" class="btn btn-ghost" id="modal-cancelar">Cancelar</button>
+        <button value="ok" class="btn btn-primary" id="modal-ok">OK</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="js/sinais.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

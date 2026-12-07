@@ -1,0 +1,1777 @@
+{
+  "versao": "2026.12",
+  "fonte": "Carta à Primeira · Edição 2026",
+  "notas": "Cada pergunta tem 3 ou 4 opções. 'correta' é a posição da resposta certa na lista 'opcoes', a contar do 0 (0 = primeira). A app baralha as opções antes de as mostrar. 'sinal' é opcional e indica a imagem a mostrar (ver js/sinais.js). Temas com 'noExame': true não entram no Modo Exame.",
+  "temas": [
+    { "id": "sinais", "nome": "Sinais de trânsito", "capitulo": 4, "icone": "🛑" },
+    { "id": "prioridades", "nome": "Prioridades e cruzamentos", "capitulo": 5, "icone": "🔀" },
+    { "id": "rotundas", "nome": "Rotundas", "capitulo": 6, "icone": "🔄" },
+    { "id": "velocidades", "nome": "Velocidades e distâncias", "capitulo": 7, "icone": "⏱️" },
+    { "id": "ultrapassagens", "nome": "Ultrapassagens e mudanças de direção", "capitulo": 8, "icone": "↗️" },
+    { "id": "estacionamento", "nome": "Paragem e estacionamento", "capitulo": 9, "icone": "🅿️" },
+    { "id": "alcool", "nome": "Álcool, drogas, medicamentos e cansaço", "capitulo": 10, "icone": "🍷" },
+    { "id": "seguranca", "nome": "Segurança e condução defensiva", "capitulo": 11, "icone": "🦺" },
+    { "id": "mecanica", "nome": "Mecânica básica e o veículo", "capitulo": 12, "icone": "🔧" },
+    { "id": "socorros", "nome": "Primeiros socorros", "capitulo": 13, "icone": "⛑️" },
+    { "id": "mota", "nome": "Bónus: carta de mota", "capitulo": 16, "icone": "🏍️", "noExame": true }
+  ],
+  "perguntas": [
+    {
+      "id": "sin-001", "tema": "sinais", "capitulo": 4, "sinal": "sentido-proibido",
+      "pergunta": "Este sinal indica:",
+      "opcoes": ["Sentido proibido: não posso entrar por aqui.", "Trânsito proibido a todos os veículos, nos dois sentidos.", "Fim de todas as proibições.", "Estacionamento proibido."],
+      "correta": 0,
+      "explicacao": "Círculo vermelho com barra branca = sentido proibido: só não entras por esse sentido. O trânsito proibido é branco com orla vermelha."
+    },
+    {
+      "id": "sin-002", "tema": "sinais", "capitulo": 4, "sinal": "transito-proibido",
+      "pergunta": "Este sinal indica:",
+      "opcoes": ["Trânsito proibido a todos os veículos, nos dois sentidos.", "Sentido proibido.", "Fim de todas as proibições.", "Paragem obrigatória."],
+      "correta": 0,
+      "explicacao": "Círculo branco com orla vermelha e sem desenho: ninguém circula, nos dois sentidos. O exame adora trocá-lo com o sentido proibido."
+    },
+    {
+      "id": "sin-003", "tema": "sinais", "capitulo": 4, "sinal": "stop",
+      "pergunta": "Perante este sinal, devo:",
+      "opcoes": ["Parar sempre junto à linha e depois ceder a passagem.", "Parar só se vier alguém.", "Abrandar muito e passar devagar se a via estiver livre."],
+      "correta": 0,
+      "explicacao": "O STOP obriga a parar sempre, com as rodas imobilizadas, mesmo sem trânsito. Passar devagarinho não chega."
+    },
+    {
+      "id": "sin-004", "tema": "sinais", "capitulo": 4, "sinal": "cedencia",
+      "pergunta": "Perante este sinal, devo:",
+      "opcoes": ["Abrandar e ceder a passagem, parando só se for preciso.", "Parar sempre, mesmo sem trânsito.", "Seguir, porque tenho prioridade."],
+      "correta": 0,
+      "explicacao": "O triângulo invertido obriga a ceder a passagem, mas não obriga a parar se a via estiver livre. Quem obriga a parar sempre é o STOP."
+    },
+    {
+      "id": "sin-005", "tema": "sinais", "capitulo": 4, "sinal": "prioridade",
+      "pergunta": "Este sinal informa que:",
+      "opcoes": ["Estou numa via com prioridade nos cruzamentos seguintes.", "Vou entrar numa autoestrada.", "Devo ceder a passagem.", "Há obras na via."],
+      "correta": 0,
+      "explicacao": "O losango amarelo indica via com prioridade: nos cruzamentos seguintes, quem vem das vias laterais cede-te a passagem."
+    },
+    {
+      "id": "sin-006", "tema": "sinais", "capitulo": 4, "sinal": "fim-prioridade",
+      "pergunta": "Este sinal indica:",
+      "opcoes": ["Fim da via com prioridade: volta a regra geral.", "Via com prioridade.", "Proibido ultrapassar.", "Cruzamento perigoso."],
+      "correta": 0,
+      "explicacao": "As riscas pretas sobre o losango indicam que acabou a tua prioridade. A partir daqui volta a regra da direita."
+    },
+    {
+      "id": "sin-007", "tema": "sinais", "capitulo": 4,
+      "pergunta": "Os sinais de perigo têm, em regra, a forma de:",
+      "opcoes": ["Triângulo com o vértice para cima e orla vermelha.", "Círculo com orla vermelha.", "Quadrado azul.", "Triângulo com o vértice para baixo."],
+      "correta": 0,
+      "explicacao": "Triângulo = tem cuidado. O triângulo invertido (vértice para baixo) é a cedência de passagem."
+    },
+    {
+      "id": "sin-008", "tema": "sinais", "capitulo": 4,
+      "pergunta": "Um sinal de obrigação reconhece-se por ser:",
+      "opcoes": ["Circular, azul, com desenho branco.", "Triangular, com orla vermelha.", "Quadrado e branco.", "Circular, branco, com orla vermelha."],
+      "correta": 0,
+      "explicacao": "Círculo azul = obrigação (fazer algo). Círculo com orla vermelha = proibição."
+    },
+    {
+      "id": "sin-009", "tema": "sinais", "capitulo": 4,
+      "pergunta": "Um sinal circular com orla vermelha é, em regra, um sinal de:",
+      "opcoes": ["Proibição.", "Obrigação.", "Informação.", "Perigo."],
+      "correta": 0,
+      "explicacao": "Círculo = cumpre. Com orla vermelha proíbe (entrar, ultrapassar, passar de X km/h); azul obriga."
+    },
+    {
+      "id": "sin-010", "tema": "sinais", "capitulo": 4, "sinal": "estacionamento-proibido",
+      "pergunta": "Este sinal proíbe:",
+      "opcoes": ["Só estacionar; posso parar.", "Parar e estacionar.", "Circular.", "Virar à direita."],
+      "correta": 0,
+      "explicacao": "Uma barra = estacionamento proibido (podes parar). Duas barras em X = paragem e estacionamento proibidos."
+    },
+    {
+      "id": "sin-011", "tema": "sinais", "capitulo": 4, "sinal": "paragem-estacionamento-proibidos",
+      "pergunta": "Este sinal indica:",
+      "opcoes": ["Paragem e estacionamento proibidos.", "Só estacionamento proibido.", "Fim da zona de estacionamento.", "Cruzamento perigoso."],
+      "correta": 0,
+      "explicacao": "X vermelho em fundo azul: nem parar nem estacionar. Uma só barra proíbe apenas estacionar."
+    },
+    {
+      "id": "sin-012", "tema": "sinais", "capitulo": 4, "sinal": "velocidade-maxima-50",
+      "pergunta": "Este sinal indica:",
+      "opcoes": ["Não posso circular a mais de 50 km/h.", "Tenho de circular a pelo menos 50 km/h.", "Fim do limite de 50 km/h.", "Distância mínima de 50 metros."],
+      "correta": 0,
+      "explicacao": "Orla vermelha proíbe: é a velocidade máxima. A velocidade mínima é um círculo azul com o número a branco."
+    },
+    {
+      "id": "sin-013", "tema": "sinais", "capitulo": 4, "sinal": "velocidade-minima-50",
+      "pergunta": "Este sinal indica:",
+      "opcoes": ["Velocidade mínima obrigatória de 50 km/h.", "Velocidade máxima de 50 km/h.", "Fim do limite de 50 km/h.", "Autoestrada a 50 metros."],
+      "correta": 0,
+      "explicacao": "Fundo azul obriga: não podes andar abaixo de 50 km/h. A orla vermelha seria o máximo."
+    },
+    {
+      "id": "sin-014", "tema": "sinais", "capitulo": 4, "sinal": "fim-limite-50",
+      "pergunta": "Este sinal indica:",
+      "opcoes": ["Fim do limite de 50 km/h: volta o limite geral da via.", "Velocidade mínima de 50 km/h.", "Proibido circular a 50 km/h.", "Velocidade recomendada de 50 km/h."],
+      "correta": 0,
+      "explicacao": "Fundo branco, número cinzento e riscas pretas = acabou uma regra. Volta o limite geral da via."
+    },
+    {
+      "id": "sin-015", "tema": "sinais", "capitulo": 4, "sinal": "sentido-obrigatorio",
+      "pergunta": "Perante este sinal, posso seguir:",
+      "opcoes": ["Só em frente.", "Em frente ou à direita.", "Para onde quiser, com cuidado.", "Só à esquerda."],
+      "correta": 0,
+      "explicacao": "Círculo azul com seta para cima: sentido obrigatório em frente. É um sinal de obrigação."
+    },
+    {
+      "id": "sin-016", "tema": "sinais", "capitulo": 4, "sinal": "virar-direita-obrigatorio",
+      "pergunta": "Este sinal indica:",
+      "opcoes": ["Virar à direita obrigatório.", "Proibido virar à direita.", "Curva perigosa à direita.", "Via com prioridade à direita."],
+      "correta": 0,
+      "explicacao": "Círculo azul = obrigatório: só podes virar à direita. Se fosse proibido, teria orla vermelha e uma barra."
+    },
+    {
+      "id": "sin-017", "tema": "sinais", "capitulo": 4, "sinal": "proibido-virar-direita",
+      "pergunta": "Este sinal indica:",
+      "opcoes": ["Proibido virar à direita.", "Virar à direita obrigatório.", "Curva à direita.", "Fim da proibição de virar à direita."],
+      "correta": 0,
+      "explicacao": "Orla vermelha e barra = proibido. O círculo azul com a seta seria a obrigação de virar."
+    },
+    {
+      "id": "sin-018", "tema": "sinais", "capitulo": 4, "sinal": "perigo-passagem-peoes",
+      "pergunta": "Este sinal indica:",
+      "opcoes": ["Que vem aí uma passagem para peões: devo moderar a velocidade.", "Que a passagem para peões é exatamente neste local.", "Que é proibida a passagem de peões.", "Uma zona pedonal."],
+      "correta": 0,
+      "explicacao": "O triângulo (perigo) avisa antes que vem aí uma passadeira. O quadrado azul é que marca o local exato."
+    },
+    {
+      "id": "sin-019", "tema": "sinais", "capitulo": 4, "sinal": "passagem-peoes",
+      "pergunta": "Este sinal indica:",
+      "opcoes": ["O local exato de uma passagem para peões.", "Que vem aí uma passagem para peões, mais à frente.", "Zona reservada a peões, proibida a veículos.", "Paragem de autocarro."],
+      "correta": 0,
+      "explicacao": "Quadrado azul = informação: a passadeira está aqui. O triângulo de perigo avisa antes de lá chegares."
+    },
+    {
+      "id": "sin-020", "tema": "sinais", "capitulo": 4, "sinal": "cruzamento-sem-prioridade",
+      "pergunta": "Este sinal indica:",
+      "opcoes": ["Cruzamento com via sem prioridade: eu tenho prioridade.", "Cruzamento onde se aplica a regra da direita.", "Hospital à frente.", "Fim da via com prioridade."],
+      "correta": 0,
+      "explicacao": "O traço vertical grosso mostra que a tua via é a principal. Uma cruz fina igual seria a regra da direita."
+    },
+    {
+      "id": "sin-021", "tema": "sinais", "capitulo": 4, "sinal": "perigo-cruzamento",
+      "pergunta": "Neste cruzamento, assinalado com este sinal, aplica-se:",
+      "opcoes": ["A regra geral: cedo a passagem a quem vem pela direita.", "A minha prioridade, porque vou na via principal.", "Paragem obrigatória para todos.", "A prioridade de quem chegar primeiro."],
+      "correta": 0,
+      "explicacao": "A cruz fina igual nos dois traços avisa de um cruzamento onde se aplica a regra da direita."
+    },
+    {
+      "id": "sin-022", "tema": "sinais", "capitulo": 4, "sinal": "perigo-lomba",
+      "pergunta": "Este sinal avisa de:",
+      "opcoes": ["Uma lomba, com visibilidade reduzida do outro lado.", "Uma descida perigosa.", "Piso escorregadio.", "Uma ponte estreita."],
+      "correta": 0,
+      "explicacao": "Lomba: não vês o que vem do outro lado. Abranda e não ultrapasses."
+    },
+    {
+      "id": "sin-023", "tema": "sinais", "capitulo": 4, "sinal": "perigo-curva-direita",
+      "pergunta": "Perante este sinal, devo:",
+      "opcoes": ["Abrandar antes da curva à direita.", "Abrandar já dentro da curva.", "Acelerar para sair mais depressa da curva.", "Virar obrigatoriamente à direita."],
+      "correta": 0,
+      "explicacao": "Os sinais de perigo aparecem antes do perigo para teres tempo de abrandar. Trava antes da curva, não dentro dela."
+    },
+    {
+      "id": "sin-024", "tema": "sinais", "capitulo": 4, "sinal": "perigo-semaforos",
+      "pergunta": "Este sinal avisa que:",
+      "opcoes": ["Vêm aí semáforos: devo preparar-me para parar.", "O semáforo seguinte está avariado.", "É proibido parar.", "Tenho prioridade no cruzamento seguinte."],
+      "correta": 0,
+      "explicacao": "É um sinal de perigo: há semáforos à frente. Prepara-te para parar."
+    },
+    {
+      "id": "sin-025", "tema": "sinais", "capitulo": 4, "sinal": "perigo-outros",
+      "pergunta": "Este sinal indica:",
+      "opcoes": ["Outros perigos: um perigo que não tem sinal próprio.", "Proibição de buzinar.", "Fim de todas as proibições.", "Posto de socorro."],
+      "correta": 0,
+      "explicacao": "O ponto de exclamação no triângulo avisa de um perigo que não tem sinal próprio."
+    },
+    {
+      "id": "sin-026", "tema": "sinais", "capitulo": 4, "sinal": "autoestrada",
+      "pergunta": "Este sinal indica:",
+      "opcoes": ["Início de autoestrada, com limite de 120 km/h e regras próprias.", "Via reservada a pesados.", "Ponte à frente.", "Fim de autoestrada."],
+      "correta": 0,
+      "explicacao": "É um sinal de informação: começa a autoestrada, com limite de 120 km/h e regras próprias."
+    },
+    {
+      "id": "sin-027", "tema": "sinais", "capitulo": 4, "sinal": "semaforo-amarelo",
+      "pergunta": "Com a luz amarela fixa no semáforo, devo:",
+      "opcoes": ["Parar, a menos que já esteja tão perto que travar seja perigoso.", "Acelerar para passar antes do vermelho.", "Avançar sempre, com cuidado.", "Parar só se vierem peões."],
+      "correta": 0,
+      "explicacao": "O amarelo fixo manda parar. Só segues se já estiveres tão perto que travar de repente seja perigoso."
+    },
+    {
+      "id": "sin-028", "tema": "sinais", "capitulo": 4, "sinal": "semaforo-intermitente",
+      "pergunta": "A luz amarela intermitente num semáforo significa:",
+      "opcoes": ["Avançar com cuidado, cumprindo os sinais e as regras de prioridade.", "Paragem obrigatória.", "Que o semáforo vai ficar verde.", "Que tenho sempre prioridade."],
+      "correta": 0,
+      "explicacao": "Amarelo intermitente: passas com cuidado, aplicando os sinais e as regras de prioridade."
+    },
+    {
+      "id": "sin-029", "tema": "sinais", "capitulo": 4, "sinal": "semaforo-verde",
+      "pergunta": "O semáforo está verde, mas o cruzamento à frente está entupido. Devo:",
+      "opcoes": ["Esperar antes da linha até haver espaço para sair do cruzamento.", "Avançar, porque tenho verde.", "Buzinar para os outros andarem.", "Entrar e esperar no meio do cruzamento."],
+      "correta": 0,
+      "explicacao": "Com verde só avanças se houver espaço para saíres do cruzamento. Ficar parado no meio é infração, mesmo com verde."
+    },
+    {
+      "id": "sin-030", "tema": "sinais", "capitulo": 4,
+      "pergunta": "Um agente de autoridade manda-me avançar, mas o semáforo está vermelho. Devo:",
+      "opcoes": ["Obedecer ao agente.", "Parar, porque o semáforo manda mais.", "Esperar pelo verde e só depois obedecer.", "Buzinar para chamar a atenção do agente."],
+      "correta": 0,
+      "explicacao": "As ordens dos agentes estão no topo da hierarquia: valem mais do que semáforos, sinais e regras."
+    },
+    {
+      "id": "sin-031", "tema": "sinais", "capitulo": 4,
+      "pergunta": "Um agente de autoridade levanta o braço na vertical. Isto significa:",
+      "opcoes": ["Paragem para todos os que se aproximam, exceto quem já não consegue parar em segurança.", "Que posso avançar.", "Que devo virar à direita.", "Que só param os peões."],
+      "correta": 0,
+      "explicacao": "Braço levantado na vertical: param todos os que se aproximam, exceto quem já não consegue parar em segurança."
+    },
+    {
+      "id": "sin-032", "tema": "sinais", "capitulo": 4,
+      "pergunta": "Um agente tem os braços estendidos na horizontal. Eu aproximo-me por um dos lados do agente. Posso:",
+      "opcoes": ["Seguir, porque só param os que vêm de frente e de trás do agente.", "Não posso avançar: param todos.", "Só virar à direita.", "Avançar apenas se buzinar."],
+      "correta": 0,
+      "explicacao": "Braços na horizontal: param os que vêm de frente e de trás do agente. Quem vem dos lados pode seguir."
+    },
+    {
+      "id": "sin-033", "tema": "sinais", "capitulo": 4,
+      "pergunta": "Um agente balança uma luz vermelha na direção do meu carro. Devo:",
+      "opcoes": ["Parar.", "Acelerar e passar.", "Ligar os quatro piscas e continuar.", "Mudar de via e continuar."],
+      "correta": 0,
+      "explicacao": "Com a luz vermelha balançada, param os veículos para onde a luz aponta."
+    },
+    {
+      "id": "sin-034", "tema": "sinais", "capitulo": 4,
+      "pergunta": "Há sinalização temporária de obras e sinais fixos com indicações diferentes. Cumpro:",
+      "opcoes": ["A sinalização temporária.", "Os sinais fixos.", "A que for mais favorável para mim.", "As marcas no pavimento."],
+      "correta": 0,
+      "explicacao": "A sinalização temporária prevalece sobre semáforos, sinais verticais, marcas e regras gerais. Só os agentes valem mais."
+    },
+    {
+      "id": "sin-035", "tema": "sinais", "capitulo": 4,
+      "pergunta": "Qual é a ordem correta da hierarquia das indicações, da mais forte para a mais fraca?",
+      "opcoes": ["Agentes, sinalização temporária, semáforos, sinais verticais, marcas, regras gerais.", "Semáforos, agentes, sinais verticais, marcas, regras gerais.", "Sinais verticais, semáforos, agentes, marcas, regras gerais.", "Regras gerais, marcas, sinais verticais, semáforos, agentes."],
+      "correta": 0,
+      "explicacao": "Agente > obras > semáforo > sinais verticais > marcas no pavimento > regras gerais do Código."
+    },
+    {
+      "id": "sin-036", "tema": "sinais", "capitulo": 4,
+      "pergunta": "Um semáforo a funcionar está verde para mim e, no mesmo local, há um sinal de cedência de passagem. Cumpro:",
+      "opcoes": ["O semáforo, porque os sinais luminosos valem mais do que os sinais verticais.", "O sinal de cedência de passagem.", "A regra da direita.", "O que for mais seguro para mim, à minha escolha."],
+      "correta": 0,
+      "explicacao": "Na hierarquia, os sinais luminosos (semáforos) estão acima dos sinais verticais."
+    },
+    {
+      "id": "sin-037", "tema": "sinais", "capitulo": 4, "sinal": "linha-continua",
+      "pergunta": "Encontro uma linha contínua no eixo da via. Posso pisá-la para ultrapassar?",
+      "opcoes": ["Não.", "Sim, se não vier ninguém.", "Sim, fora das localidades.", "Sim, se ultrapassar um veículo lento."],
+      "correta": 0,
+      "explicacao": "A linha contínua não se pisa nem se passa. Pisá-la é contraordenação muito grave (−4 pontos)."
+    },
+    {
+      "id": "sin-038", "tema": "sinais", "capitulo": 4, "sinal": "linha-mista",
+      "pergunta": "Numa linha mista (contínua e descontínua lado a lado), quem pode passar?",
+      "opcoes": ["Só quem tem a linha descontínua do seu lado.", "Só quem tem a linha contínua do seu lado.", "Ninguém.", "Todos, com cuidado."],
+      "correta": 0,
+      "explicacao": "Na linha mista, passa só quem tem a descontínua do seu lado. Para o outro lado conta como contínua."
+    },
+    {
+      "id": "sin-039", "tema": "sinais", "capitulo": 4, "sinal": "zebrado",
+      "pergunta": "Uma zona com riscas oblíquas pintadas no chão (zebrado) significa que:",
+      "opcoes": ["Não se pode circular nem parar em cima dela.", "É uma passadeira para peões.", "Posso estacionar se for rápido.", "É uma via reservada a bicicletas."],
+      "correta": 0,
+      "explicacao": "Zebrado (riscas oblíquas): não se circula nem se para em cima."
+    },
+    {
+      "id": "sin-040", "tema": "sinais", "capitulo": 4, "sinal": "linha-amarela-continua",
+      "pergunta": "Uma linha amarela contínua junto ao passeio significa:",
+      "opcoes": ["Proibido parar e estacionar.", "Estacionamento reservado a táxis.", "Zona de cargas e descargas.", "Só proibido estacionar."],
+      "correta": 0,
+      "explicacao": "Amarela contínua junto ao passeio: proibido parar e estacionar. Amarela tracejada: só proibido estacionar."
+    },
+    {
+      "id": "sin-041", "tema": "sinais", "capitulo": 4,
+      "pergunta": "Uma linha amarela tracejada junto ao passeio indica:",
+      "opcoes": ["Proibido estacionar (parar é permitido).", "Proibido parar e estacionar.", "Estacionamento pago.", "Faixa reservada a autocarros."],
+      "correta": 0,
+      "explicacao": "Amarela tracejada = proibido estacionar. Amarela contínua = proibido parar e estacionar."
+    },
+    {
+      "id": "sin-042", "tema": "sinais", "capitulo": 4,
+      "pergunta": "Uma linha transversal tracejada (ou em forma de \"dentes\") no pavimento indica:",
+      "opcoes": ["Linha de cedência de passagem.", "Linha de paragem obrigatória do STOP.", "Passagem para peões.", "Início de zona de estacionamento."],
+      "correta": 0,
+      "explicacao": "A linha transversal tracejada ou em dentes marca a cedência de passagem. A linha transversal contínua (com STOP) é onde paras."
+    },
+    {
+      "id": "sin-043", "tema": "sinais", "capitulo": 4, "sinal": "proibido-ultrapassar",
+      "pergunta": "Este sinal indica:",
+      "opcoes": ["Proibido ultrapassar.", "Fim da proibição de ultrapassar.", "Trânsito proibido a automóveis.", "Distância mínima entre veículos."],
+      "correta": 0,
+      "explicacao": "Círculo com orla vermelha e dois veículos: proibição de ultrapassar. Vale para automóveis e motas."
+    },
+    {
+      "id": "sin-044", "tema": "sinais", "capitulo": 4, "sinal": "parque",
+      "pergunta": "Este sinal indica:",
+      "opcoes": ["Parque de estacionamento.", "Proibido estacionar.", "Posto de polícia.", "Paragem de autocarro."],
+      "correta": 0,
+      "explicacao": "Quadrado azul com P branco: sinal de informação de parque de estacionamento."
+    },
+    {
+      "id": "sin-045", "tema": "sinais", "capitulo": 4, "sinal": "rotunda",
+      "pergunta": "Este sinal indica:",
+      "opcoes": ["Rotunda: sentido giratório obrigatório.", "Proibido inverter a marcha.", "Fim de todas as proibições.", "Reciclagem."],
+      "correta": 0,
+      "explicacao": "Círculo azul com setas em círculo: sentido giratório obrigatório (rotunda). É um sinal de obrigação."
+    },
+    {
+      "id": "sin-046", "tema": "sinais", "capitulo": 4, "sinal": "semaforo-vermelho",
+      "pergunta": "Com a luz vermelha no semáforo, devo:",
+      "opcoes": ["Parar antes da linha de paragem.", "Parar só se houver trânsito no cruzamento.", "Avançar com cuidado se for virar à direita.", "Parar em cima da passadeira."],
+      "correta": 0,
+      "explicacao": "Vermelho: paras antes da linha de paragem. Passar o vermelho é contraordenação muito grave (−4 pontos)."
+    },
+    {
+      "id": "pri-001", "tema": "prioridades", "capitulo": 5,
+      "pergunta": "Num cruzamento sem sinais, sem semáforos e sem agentes, quem passa primeiro?",
+      "opcoes": ["Quem vem pela direita.", "Quem vem pela esquerda.", "Quem chegar primeiro.", "O veículo maior."],
+      "correta": 0,
+      "explicacao": "Regra de ouro: cedes a passagem a quem aparece pela tua direita. \"Direita livre, eu sigo.\""
+    },
+    {
+      "id": "pri-002", "tema": "prioridades", "capitulo": 5, "sinal": "cruz-direita",
+      "pergunta": "Sou o condutor do carro A. Neste cruzamento sem sinais, quem passa primeiro?",
+      "opcoes": ["O carro B, porque vem pela minha direita.", "Eu, porque vou em frente.", "Quem chegar primeiro ao centro do cruzamento.", "Eu, porque B vem de uma rua mais estreita."],
+      "correta": 0,
+      "explicacao": "B aparece pela direita de A. Sem sinais, A cede a passagem a B."
+    },
+    {
+      "id": "pri-003", "tema": "prioridades", "capitulo": 5,
+      "pergunta": "Estou a sair de um parque de estacionamento para a estrada. Devo:",
+      "opcoes": ["Ceder a passagem a quem circula na estrada.", "Usar a regra da direita.", "Avançar se o outro carro for mais lento.", "Avançar se buzinar antes."],
+      "correta": 0,
+      "explicacao": "Quem sai de parques, garagens, postos de combustível ou caminhos particulares cede sempre."
+    },
+    {
+      "id": "pri-004", "tema": "prioridades", "capitulo": 5, "sinal": "stop",
+      "pergunta": "Chego a este sinal e não vem ninguém. Devo:",
+      "opcoes": ["Parar e só depois avançar.", "Passar devagar sem parar.", "Buzinar e avançar.", "Avançar, porque a via está livre."],
+      "correta": 0,
+      "explicacao": "O STOP obriga a parar sempre, com ou sem trânsito."
+    },
+    {
+      "id": "pri-005", "tema": "prioridades", "capitulo": 5,
+      "pergunta": "Uma ambulância em marcha de urgência, com luzes azuis e sirene, aproxima-se por trás. Devo:",
+      "opcoes": ["Facilitar a passagem, encostando-me com segurança.", "Manter a marcha, porque tenho prioridade.", "Travar a fundo no meio da via.", "Acelerar para me afastar dela."],
+      "correta": 0,
+      "explicacao": "Veículos em marcha de urgência passam sempre. Encosta-te e abre espaço, sem manobras bruscas."
+    },
+    {
+      "id": "pri-006", "tema": "prioridades", "capitulo": 5,
+      "pergunta": "Vou virar à direita e há um peão a atravessar a rua onde vou entrar, sem passadeira. Devo:",
+      "opcoes": ["Ceder a passagem ao peão.", "Passar à frente do peão, porque não há passadeira.", "Buzinar para o peão se afastar.", "Acelerar para passar antes dele."],
+      "correta": 0,
+      "explicacao": "Ao mudar de direção, cedes aos peões que atravessam a via onde vais entrar, mesmo sem passadeira."
+    },
+    {
+      "id": "pri-007", "tema": "prioridades", "capitulo": 5, "sinal": "prioridade",
+      "pergunta": "Estou numa via com este sinal. Num cruzamento, aparece um carro pela minha direita. Quem passa?",
+      "opcoes": ["Eu, porque estou na via com prioridade.", "Ele, porque vem pela direita.", "Quem for mais rápido.", "Quem chegar primeiro."],
+      "correta": 0,
+      "explicacao": "A sinalização vale mais do que a regra da direita. Quem está na via com prioridade passa."
+    },
+    {
+      "id": "pri-008", "tema": "prioridades", "capitulo": 5, "sinal": "cruz-esquerda",
+      "pergunta": "Sou o condutor A e vou virar à esquerda num cruzamento sem sinais. O carro B vem de frente e segue em frente. Quem passa primeiro?",
+      "opcoes": ["O carro B.", "Eu, o carro A.", "Quem buzinar primeiro.", "Quem tiver o pisca ligado."],
+      "correta": 0,
+      "explicacao": "Quem vira à esquerda cede a quem vem de frente."
+    },
+    {
+      "id": "pri-009", "tema": "prioridades", "capitulo": 5,
+      "pergunta": "Os semáforos de um cruzamento estão desligados. Aplica-se:",
+      "opcoes": ["A sinalização vertical que houver e, se não houver, a regra geral.", "Paragem obrigatória para todos.", "Passa quem for maior.", "Passa quem vier pela esquerda."],
+      "correta": 0,
+      "explicacao": "Sem semáforos a funcionar, desces na hierarquia: sinais verticais, marcas e, por fim, as regras gerais."
+    },
+    {
+      "id": "pri-010", "tema": "prioridades", "capitulo": 5,
+      "pergunta": "Ao entrar numa autoestrada pelo ramal de acesso, devo:",
+      "opcoes": ["Ceder a passagem a quem circula na autoestrada.", "Entrar, porque venho da direita.", "Parar sempre no fim do ramal.", "Ligar os quatro piscas e entrar."],
+      "correta": 0,
+      "explicacao": "Quem entra pelo ramal cede a quem já lá circula. Ajusta a velocidade na via de aceleração."
+    },
+    {
+      "id": "pri-011", "tema": "prioridades", "capitulo": 5,
+      "pergunta": "Saio de um caminho de terra batida para uma estrada asfaltada. Devo:",
+      "opcoes": ["Ceder a passagem.", "Usar a regra da direita.", "Avançar, porque cheguei primeiro.", "Avançar se a estrada for secundária."],
+      "correta": 0,
+      "explicacao": "Quem sai de caminhos de terra batida ou caminhos particulares para uma via pavimentada cede sempre."
+    },
+    {
+      "id": "pri-012", "tema": "prioridades", "capitulo": 5, "sinal": "cruz-abc",
+      "pergunta": "Três carros chegam a um cruzamento sem sinais: A (de sul), B (de este) e C (de norte), todos em frente. A ordem de passagem é:",
+      "opcoes": ["C, B, A", "A, B, C", "B, A, C", "B, C, A"],
+      "correta": 0,
+      "explicacao": "C não tem ninguém à direita e passa primeiro. Depois B, que só tinha C à direita. A passa em último."
+    },
+    {
+      "id": "pri-013", "tema": "prioridades", "capitulo": 5,
+      "pergunta": "Estou a sair de um posto de combustível e vem um carro pela minha esquerda, na estrada. Quem passa primeiro?",
+      "opcoes": ["O carro que circula na estrada.", "Eu, porque ele vem pela minha esquerda.", "Quem chegar primeiro.", "Eu, se ligar o pisca."],
+      "correta": 0,
+      "explicacao": "Sair de postos de combustível é uma das exceções: cedes sempre, mesmo que o outro venha pela tua esquerda."
+    },
+    {
+      "id": "pri-014", "tema": "prioridades", "capitulo": 5,
+      "pergunta": "Uma ambulância circula normalmente, sem luzes azuis nem sirene ligadas. Tem prioridade sobre mim?",
+      "opcoes": ["Não: segue as regras como os outros veículos.", "Sim, as ambulâncias têm sempre prioridade.", "Sim, mas só dentro das localidades.", "Só se for maior do que o meu carro."],
+      "correta": 0,
+      "explicacao": "Um veículo prioritário só é prioritário em marcha de urgência, com os sinais luminosos e sonoros ligados."
+    },
+    {
+      "id": "pri-015", "tema": "prioridades", "capitulo": 5,
+      "pergunta": "Quatro carros chegam ao mesmo tempo a um cruzamento sem sinais, um de cada lado. O que acontece?",
+      "opcoes": ["Todos têm alguém à direita: um cede por gesto e depois aplica-se a regra aos restantes.", "Passa quem vem de norte.", "Passa o carro maior.", "Todos avançam ao mesmo tempo, devagar."],
+      "correta": 0,
+      "explicacao": "Com quatro carros, todos têm alguém à direita. Um tem de ceder por gesto e depois aplica-se a regra da direita aos restantes."
+    },
+    {
+      "id": "pri-016", "tema": "prioridades", "capitulo": 5,
+      "pergunta": "Ao chegar a um cruzamento, qual é a primeira coisa a verificar para saber quem passa?",
+      "opcoes": ["Se há um agente a regular o trânsito.", "Se alguém vem pela direita.", "Se há sinais de STOP.", "Qual dos carros é mais rápido."],
+      "correta": 0,
+      "explicacao": "Filtro dos 5 passos: agente → semáforo → sinais → saídas de parques/terra batida → só então a regra da direita."
+    },
+    {
+      "id": "pri-017", "tema": "prioridades", "capitulo": 5,
+      "pergunta": "Tenho prioridade num cruzamento, mas vejo que o outro condutor não vai parar. Devo:",
+      "opcoes": ["Moderar a velocidade e travar se for preciso para evitar o acidente.", "Manter a velocidade, porque tenho razão.", "Acelerar para passar primeiro.", "Buzinar e manter a marcha."],
+      "correta": 0,
+      "explicacao": "Ter prioridade não é ter razão para bater. Mesmo com prioridade, deves moderar a velocidade e evitar o choque."
+    },
+    {
+      "id": "pri-018", "tema": "prioridades", "capitulo": 5, "sinal": "stop",
+      "pergunta": "Tenho um sinal STOP e vem um carro pela minha esquerda, numa via sem sinais. Devo:",
+      "opcoes": ["Parar e ceder-lhe a passagem.", "Passar, porque ele vem pela minha esquerda.", "Parar e depois avançar primeiro, porque venho da direita.", "Abrandar e passar sem parar."],
+      "correta": 0,
+      "explicacao": "Os sinais valem mais do que a regra da direita. Com STOP, paras e cedes, mesmo a quem vem pela tua esquerda."
+    },
+    {
+      "id": "pri-019", "tema": "prioridades", "capitulo": 5,
+      "pergunta": "Vou virar à esquerda e um carro vem de frente para virar à direita. Quem passa primeiro?",
+      "opcoes": ["O carro que vem de frente.", "Eu, porque cheguei primeiro.", "Eu, porque ele vai virar.", "Quem tiver o pisca ligado há mais tempo."],
+      "correta": 0,
+      "explicacao": "Quem vira à esquerda cede a quem vem de frente, seja a seguir em frente ou a virar à direita."
+    },
+    {
+      "id": "pri-020", "tema": "prioridades", "capitulo": 5,
+      "pergunta": "Um peão está a atravessar numa passadeira. Devo:",
+      "opcoes": ["Ceder-lhe a passagem.", "Passar se ele ainda estiver do outro lado da via.", "Buzinar para ele se apressar.", "Passar, porque os carros têm prioridade."],
+      "correta": 0,
+      "explicacao": "Cedes sempre aos peões nas passadeiras."
+    },
+    {
+      "id": "pri-021", "tema": "prioridades", "capitulo": 5,
+      "pergunta": "Ouço uma sirene e vejo luzes azuis de um carro de bombeiros atrás de mim. Para lhe facilitar a passagem, posso:",
+      "opcoes": ["Encostar-me com segurança, sem manobras perigosas.", "Travar a fundo onde estiver.", "Fazer uma manobra brusca para a berma, sem olhar.", "Acelerar muito acima do limite para fugir."],
+      "correta": 0,
+      "explicacao": "Facilitas a passagem, mas sem manobras perigosas: encosta-te quando for seguro."
+    },
+    {
+      "id": "rot-001", "tema": "rotundas", "capitulo": 6,
+      "pergunta": "Ao chegar a uma rotunda, quem tem prioridade?",
+      "opcoes": ["Quem já circula dentro da rotunda.", "Quem vai entrar, se vier da direita.", "Quem for mais depressa.", "Quem vai entrar pela via principal."],
+      "correta": 0,
+      "explicacao": "Entras a ceder. Quem já está dentro da rotunda tem prioridade, seja qual for a via onde circula."
+    },
+    {
+      "id": "rot-002", "tema": "rotundas", "capitulo": 6,
+      "pergunta": "Quero sair na 1.ª saída de uma rotunda com duas vias. Que via ocupo?",
+      "opcoes": ["A via da direita, da entrada até à saída.", "A via da esquerda.", "Qualquer uma.", "A da esquerda e mudo para a direita antes de sair."],
+      "correta": 0,
+      "explicacao": "1.ª saída = via da direita, desde a entrada até sair."
+    },
+    {
+      "id": "rot-003", "tema": "rotundas", "capitulo": 6,
+      "pergunta": "Quero sair na 3.ª saída de uma rotunda de duas vias. Quando passo para a via da direita?",
+      "opcoes": ["Depois de passar a 2.ª saída.", "Logo à entrada.", "Nunca: saio pela via da esquerda.", "Antes de passar a 1.ª saída."],
+      "correta": 0,
+      "explicacao": "\"Passa a anterior, encosta à direita.\" Só ocupas a via da direita depois de passares a saída imediatamente anterior à tua."
+    },
+    {
+      "id": "rot-004", "tema": "rotundas", "capitulo": 6,
+      "pergunta": "Que veículos podem circular sempre na via da direita da rotunda, mesmo que não saiam na saída seguinte?",
+      "opcoes": ["Pesados, velocípedes e veículos de tração animal.", "Motociclos e ligeiros.", "Apenas autocarros.", "Todos os veículos com reboque."],
+      "correta": 0,
+      "explicacao": "Pesados, velocípedes e veículos de tração animal podem usar a via da direita, mas têm de deixar sair quem vem de dentro."
+    },
+    {
+      "id": "rot-005", "tema": "rotundas", "capitulo": 6,
+      "pergunta": "Conduzo um motociclo numa rotunda. Posso circular sempre na via da direita?",
+      "opcoes": ["Não: cumpro as mesmas regras que os automóveis.", "Sim, como as bicicletas.", "Só fora das localidades.", "Sim, se a mota tiver menos de 125 cm³."],
+      "correta": 0,
+      "explicacao": "A exceção da via da direita não inclui motociclos. Na mota segues as regras dos carros."
+    },
+    {
+      "id": "rot-006", "tema": "rotundas", "capitulo": 6,
+      "pergunta": "Antes de sair da rotunda, devo:",
+      "opcoes": ["Ligar o pisca da direita com antecedência.", "Buzinar.", "Ligar os quatro piscas.", "Ligar o pisca da esquerda."],
+      "correta": 0,
+      "explicacao": "Sair da rotunda é uma mudança de direção: sinaliza com o pisca da direita a tempo."
+    },
+    {
+      "id": "rot-007", "tema": "rotundas", "capitulo": 6,
+      "pergunta": "Para mudar da via de dentro para a via da direita, dentro da rotunda, devo:",
+      "opcoes": ["Sinalizar e verificar espelhos e ângulo morto.", "Mudar sem sinalizar, porque estou na rotunda.", "Basta acelerar.", "Buzinar e mudar."],
+      "correta": 0,
+      "explicacao": "Mudar de via é uma manobra: espelhos, pisca, ângulo morto e só depois mudar."
+    },
+    {
+      "id": "rot-008", "tema": "rotundas", "capitulo": 6,
+      "pergunta": "É permitido parar ou estacionar dentro de uma rotunda?",
+      "opcoes": ["Não.", "Sim, com os quatro piscas ligados.", "Só para cargas e descargas.", "Sim, na via da direita."],
+      "correta": 0,
+      "explicacao": "É proibido parar ou estacionar nas rotundas e a menos de 5 m delas."
+    },
+    {
+      "id": "rot-009", "tema": "rotundas", "capitulo": 6,
+      "pergunta": "Numa rotunda, em Portugal, os veículos circulam:",
+      "opcoes": ["No sentido contrário ao dos ponteiros do relógio.", "No sentido dos ponteiros do relógio.", "Em qualquer sentido.", "No sentido indicado pelo condutor da frente."],
+      "correta": 0,
+      "explicacao": "Em Portugal circula-se pela direita, por isso a rotunda contorna-se no sentido contrário ao dos ponteiros do relógio."
+    },
+    {
+      "id": "rot-010", "tema": "rotundas", "capitulo": 6,
+      "pergunta": "Quero dar a volta completa (inverter o sentido) numa rotunda de duas vias. Circulo:",
+      "opcoes": ["Na via da esquerda (interior) e passo para a direita depois da penúltima saída.", "Sempre na via da direita.", "Pela berma.", "Na via da esquerda até sair, sem mudar de via."],
+      "correta": 0,
+      "explicacao": "Para saídas afastadas usas a via interior e só passas para a direita depois da saída anterior à tua."
+    },
+    {
+      "id": "rot-011", "tema": "rotundas", "capitulo": 6,
+      "pergunta": "Quero sair na 2.ª saída de uma rotunda com duas vias. Entro:",
+      "opcoes": ["Pela via da esquerda e passo para a direita depois da 1.ª saída.", "Pela via da direita e fico nela até sair.", "Por qualquer via.", "Pela via da esquerda e saio a partir dela."],
+      "correta": 0,
+      "explicacao": "Para saídas que não a primeira, vais por dentro e passas para a direita depois da saída anterior à tua."
+    },
+    {
+      "id": "rot-012", "tema": "rotundas", "capitulo": 6,
+      "pergunta": "Circulo na via de dentro de uma rotunda e quero sair. Tenho automaticamente prioridade sobre quem está na via da direita?",
+      "opcoes": ["Não: tenho de sinalizar e mudar de via em segurança.", "Sim, quem sai tem sempre prioridade.", "Sim, se ligar o pisca.", "Sim, se for a 1.ª saída."],
+      "correta": 0,
+      "explicacao": "Quem vem de dentro e quer sair não tem automaticamente prioridade: sinaliza e muda de via em segurança."
+    },
+    {
+      "id": "rot-013", "tema": "rotundas", "capitulo": 6,
+      "pergunta": "Um camião circula na via da direita da rotunda e não vai sair na próxima saída. Eu venho da via de dentro para sair. O camião deve:",
+      "opcoes": ["Deixar-me sair.", "Manter a marcha, porque está na via da direita.", "Mudar para a via de dentro.", "Parar sempre que vê um carro na via de dentro."],
+      "correta": 0,
+      "explicacao": "Pesados, velocípedes e tração animal podem usar a via da direita, mas têm de deixar sair quem vem da via de dentro."
+    },
+    {
+      "id": "rot-014", "tema": "rotundas", "capitulo": 6,
+      "pergunta": "Vou sair na 3.ª saída de uma rotunda. Quando ligo o pisca da direita?",
+      "opcoes": ["Logo depois de passar a 2.ª saída.", "Logo à entrada da rotunda.", "Só quando já estiver a sair.", "Não preciso de pisca na rotunda."],
+      "correta": 0,
+      "explicacao": "Liga o pisca da direita logo depois de passares a saída anterior à tua. Assim avisas quem está atrás e quem vai entrar."
+    },
+    {
+      "id": "rot-015", "tema": "rotundas", "capitulo": 6,
+      "pergunta": "Um ciclista circula na via da direita da rotunda e não sai na saída seguinte. Isto é:",
+      "opcoes": ["Permitido.", "Proibido: tem de ir pela via de dentro.", "Permitido só de dia.", "Proibido fora das localidades."],
+      "correta": 0,
+      "explicacao": "Os velocípedes (bicicletas e trotinetes) podem circular sempre na via da direita da rotunda."
+    },
+    {
+      "id": "rot-016", "tema": "rotundas", "capitulo": 6,
+      "pergunta": "Não ceder a passagem a quem circula na rotunda dá uma coima de:",
+      "opcoes": ["120 € a 600 €.", "30 € a 150 €.", "500 € a 2500 €.", "Não dá coima, só aviso."],
+      "correta": 0,
+      "explicacao": "Não ceder a passagem a quem circula na rotunda: 120 € a 600 €. Não ocupar a via certa: 60 € a 300 €."
+    },
+    {
+      "id": "vel-001", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Qual é o limite geral para um automóvel ligeiro de passageiros dentro das localidades?",
+      "opcoes": ["50 km/h", "40 km/h", "60 km/h", "70 km/h"],
+      "correta": 0,
+      "explicacao": "Dentro das localidades: 50 km/h para ligeiros e motociclos."
+    },
+    {
+      "id": "vel-002", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Qual é o limite geral para um ligeiro de passageiros numa estrada nacional, fora das localidades?",
+      "opcoes": ["90 km/h", "80 km/h", "100 km/h", "120 km/h"],
+      "correta": 0,
+      "explicacao": "Fora das localidades, nas restantes vias: 90 km/h. Decora 50 · 90 · 100 · 120."
+    },
+    {
+      "id": "vel-003", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Numa via reservada a automóveis e motociclos, o limite para um ligeiro de passageiros é:",
+      "opcoes": ["100 km/h", "90 km/h", "120 km/h", "110 km/h"],
+      "correta": 0,
+      "explicacao": "Vias reservadas a automóveis e motociclos: 100 km/h."
+    },
+    {
+      "id": "vel-004", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Na autoestrada, um ligeiro de passageiros sem reboque pode circular até:",
+      "opcoes": ["120 km/h", "100 km/h", "130 km/h", "110 km/h"],
+      "correta": 0,
+      "explicacao": "Autoestrada: 120 km/h para ligeiros de passageiros e motociclos acima de 50 cm³."
+    },
+    {
+      "id": "vel-005", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Um ligeiro de passageiros com reboque, na autoestrada, pode circular até:",
+      "opcoes": ["100 km/h", "110 km/h", "120 km/h", "90 km/h"],
+      "correta": 0,
+      "explicacao": "Com reboque: 50 / 70 / 80 / 100 km/h (localidade / fora / via reservada / autoestrada)."
+    },
+    {
+      "id": "vel-006", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Um ligeiro com reboque, fora das localidades, numa estrada nacional, pode circular até:",
+      "opcoes": ["70 km/h", "80 km/h", "90 km/h", "60 km/h"],
+      "correta": 0,
+      "explicacao": "Com reboque tira 20 aos valores de fora da localidade: 70 · 80 · 100."
+    },
+    {
+      "id": "vel-007", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Um ligeiro com reboque, numa via reservada a automóveis e motociclos, pode circular até:",
+      "opcoes": ["80 km/h", "70 km/h", "90 km/h", "100 km/h"],
+      "correta": 0,
+      "explicacao": "Com reboque: 50 / 70 / 80 / 100 km/h. Na via reservada são 80 km/h."
+    },
+    {
+      "id": "vel-008", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Um ligeiro de mercadorias, na autoestrada, pode circular até:",
+      "opcoes": ["110 km/h", "120 km/h", "100 km/h", "90 km/h"],
+      "correta": 0,
+      "explicacao": "Ligeiro de mercadorias: 50 / 80 / 90 / 110 km/h (localidade / fora / via reservada / autoestrada)."
+    },
+    {
+      "id": "vel-009", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Um ligeiro de mercadorias, fora das localidades, numa estrada nacional, pode circular até:",
+      "opcoes": ["80 km/h", "90 km/h", "70 km/h", "100 km/h"],
+      "correta": 0,
+      "explicacao": "Ligeiro de mercadorias fora das localidades: 80 km/h."
+    },
+    {
+      "id": "vel-010", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Um ciclomotor, dentro das localidades, pode circular até:",
+      "opcoes": ["40 km/h", "50 km/h", "45 km/h", "30 km/h"],
+      "correta": 0,
+      "explicacao": "Ciclomotor: 40 km/h dentro das localidades e 45 km/h fora. Não circula em autoestradas nem vias reservadas."
+    },
+    {
+      "id": "vel-011", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Numa zona de coexistência, a velocidade máxima é:",
+      "opcoes": ["20 km/h", "30 km/h", "50 km/h", "10 km/h"],
+      "correta": 0,
+      "explicacao": "Zonas de coexistência: 20 km/h para todos."
+    },
+    {
+      "id": "vel-012", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Qual é a velocidade mínima na autoestrada, salvo sinalização?",
+      "opcoes": ["50 km/h", "40 km/h", "60 km/h", "Não há velocidade mínima."],
+      "correta": 0,
+      "explicacao": "Na autoestrada não podes circular abaixo de 50 km/h, salvo sinalização em contrário."
+    },
+    {
+      "id": "vel-013", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Tenho carta há 6 meses e conduzo um ligeiro de passageiros. Na autoestrada, o meu limite é:",
+      "opcoes": ["120 km/h, como os outros condutores.", "90 km/h.", "100 km/h.", "80 km/h."],
+      "correta": 0,
+      "explicacao": "O antigo dístico \"90\" já não existe. Em regime probatório os limites de velocidade são os mesmos. Muda o álcool (0,2 g/l)."
+    },
+    {
+      "id": "vel-014", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Se duplicar a velocidade, a distância de travagem fica aproximadamente:",
+      "opcoes": ["Quatro vezes maior.", "Duas vezes maior.", "Igual.", "Três vezes maior."],
+      "correta": 0,
+      "explicacao": "A distância de travagem cresce com o quadrado da velocidade: o dobro da velocidade dá cerca de quatro vezes a distância."
+    },
+    {
+      "id": "vel-015", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "A distância de paragem é:",
+      "opcoes": ["A distância de reação mais a distância de travagem.", "A distância de travagem.", "A distância ao carro da frente.", "A distância percorrida durante 2 segundos."],
+      "correta": 0,
+      "explicacao": "Paragem = reação (o que andas antes de começar a travar) + travagem."
+    },
+    {
+      "id": "vel-016", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Com piso molhado, a distância de segurança ao carro da frente deve:",
+      "opcoes": ["Aumentar.", "Manter-se igual.", "Diminuir, porque se vai mais devagar.", "Ser de 1 segundo."],
+      "correta": 0,
+      "explicacao": "Com piso molhado travas pior: aumenta a distância (com chuva, conta 4 segundos em vez de 2)."
+    },
+    {
+      "id": "vel-017", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Com piso seco, a distância de segurança ao carro da frente deve ser de pelo menos:",
+      "opcoes": ["2 segundos.", "1 segundo.", "5 metros.", "10 metros."],
+      "correta": 0,
+      "explicacao": "Regra dos 2 segundos: quando o carro da frente passa um ponto de referência, conta \"mil e um, mil e dois\"."
+    },
+    {
+      "id": "vel-018", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Com chuva, a regra prática para a distância ao carro da frente passa a ser de:",
+      "opcoes": ["4 segundos.", "2 segundos.", "1 segundo.", "3 metros."],
+      "correta": 0,
+      "explicacao": "Com chuva, conta 4 segundos. Com nevoeiro ou gelo, ainda mais."
+    },
+    {
+      "id": "vel-019", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Devo moderar especialmente a velocidade:",
+      "opcoes": ["Ao aproximar-me de passadeiras, escolas, cruzamentos e com mau tempo.", "Só quando há sinal a obrigar.", "Só dentro das localidades.", "Só de noite."],
+      "correta": 0,
+      "explicacao": "O limite é o máximo, não uma recomendação. O Código obriga a moderar nestas situações, haja ou não sinal."
+    },
+    {
+      "id": "vel-020", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Ultrapassar o limite em 25 km/h dentro de uma localidade, num ligeiro, é:",
+      "opcoes": ["Contraordenação grave.", "Contraordenação leve.", "Contraordenação muito grave.", "Crime."],
+      "correta": 0,
+      "explicacao": "Dentro da localidade: até 20 km/h a mais é leve; de 20 a 40 km/h é grave (120 € a 600 €, −2 pontos)."
+    },
+    {
+      "id": "vel-021", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Fora das localidades, exceder o limite em 25 km/h num ligeiro é:",
+      "opcoes": ["Contraordenação leve.", "Contraordenação grave.", "Contraordenação muito grave.", "Crime."],
+      "correta": 0,
+      "explicacao": "Fora das localidades os degraus são 30 · 60 · 80. Até 30 km/h a mais é leve (60 € a 300 €, sem perda de pontos)."
+    },
+    {
+      "id": "vel-022", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Dentro de uma localidade, exceder o limite em 50 km/h num ligeiro é:",
+      "opcoes": ["Contraordenação muito grave.", "Contraordenação grave.", "Contraordenação leve.", "Não é punido se a via estiver livre."],
+      "correta": 0,
+      "explicacao": "Dentro da localidade: mais de 40 km/h acima do limite é muito grave (−4 pontos, inibição de 2 meses a 2 anos)."
+    },
+    {
+      "id": "vel-023", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Um motociclo de 600 cm³, sem carro lateral, na autoestrada, pode circular até:",
+      "opcoes": ["120 km/h", "100 km/h", "110 km/h", "90 km/h"],
+      "correta": 0,
+      "explicacao": "Motociclos acima de 50 cm³ sem carro lateral têm os mesmos limites do ligeiro: 120 km/h na autoestrada."
+    },
+    {
+      "id": "vel-024", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Um motociclo com carro lateral, na autoestrada, pode circular até:",
+      "opcoes": ["100 km/h", "120 km/h", "90 km/h", "80 km/h"],
+      "correta": 0,
+      "explicacao": "Motociclo com carro lateral ou reboque: 50 / 70 / 80 / 100 km/h, como o ligeiro com reboque."
+    },
+    {
+      "id": "vel-025", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "A 50 km/h, em piso seco, a distância de paragem de um condutor atento é de cerca de:",
+      "opcoes": ["28 metros.", "10 metros.", "71 metros.", "5 metros."],
+      "correta": 0,
+      "explicacao": "A 50 km/h em piso seco ≈ 28 m; com piso molhado ≈ 39 m. A 90 km/h em piso seco ≈ 71 m."
+    },
+    {
+      "id": "vel-026", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Que fatores aumentam o tempo de reação e, por isso, a distância de paragem?",
+      "opcoes": ["Cansaço, álcool e uso do telemóvel.", "Pneus novos.", "Piso seco.", "Boa visibilidade."],
+      "correta": 0,
+      "explicacao": "O tempo de reação de um condutor atento é cerca de 1 segundo. Com cansaço, álcool ou telemóvel é muito mais lento."
+    },
+    {
+      "id": "vel-027", "tema": "velocidades", "capitulo": 7,
+      "pergunta": "Uma contraordenação grave por excesso de velocidade numa zona de coexistência tira:",
+      "opcoes": ["3 pontos.", "2 pontos.", "Nenhum ponto.", "6 pontos."],
+      "correta": 0,
+      "explicacao": "Numa zona de coexistência os pontos sobem: −3 na grave e −5 na muito grave."
+    },
+    {
+      "id": "ult-001", "tema": "ultrapassagens", "capitulo": 8,
+      "pergunta": "Em regra, a ultrapassagem faz-se:",
+      "opcoes": ["Pela esquerda.", "Pela direita.", "Pelo lado mais livre.", "Pela berma."],
+      "correta": 0,
+      "explicacao": "Ultrapassa-se pela esquerda. Pela direita só em casos especiais."
+    },
+    {
+      "id": "ult-002", "tema": "ultrapassagens", "capitulo": 8,
+      "pergunta": "Posso ultrapassar pela direita um veículo que:",
+      "opcoes": ["Sinalizou que vai virar à esquerda e se encostou ao eixo da via.", "Vai devagar na via da esquerda.", "Nunca, em nenhum caso.", "Vai a menos de 50 km/h."],
+      "correta": 0,
+      "explicacao": "Se o da frente sinalizou que vai virar à esquerda e se encostou ao eixo, podes passar pela direita com cuidado."
+    },
+    {
+      "id": "ult-003", "tema": "ultrapassagens", "capitulo": 8,
+      "pergunta": "Que distância lateral mínima devo deixar ao ultrapassar um ciclista?",
+      "opcoes": ["1,5 m", "0,5 m", "1 m", "2,5 m"],
+      "correta": 0,
+      "explicacao": "O Código exige pelo menos 1,5 m de distância lateral a um velocípede, e deves abrandar."
+    },
+    {
+      "id": "ult-004", "tema": "ultrapassagens", "capitulo": 8,
+      "pergunta": "É proibido ultrapassar:",
+      "opcoes": ["Imediatamente antes e nas passagens para peões.", "Em retas com boa visibilidade.", "Em autoestradas.", "Veículos pesados."],
+      "correta": 0,
+      "explicacao": "É proibido ultrapassar imediatamente antes e nas passadeiras, e também em curvas e lombas sem visibilidade."
+    },
+    {
+      "id": "ult-005", "tema": "ultrapassagens", "capitulo": 8,
+      "pergunta": "Estou a ser ultrapassado. Devo:",
+      "opcoes": ["Não aumentar a velocidade e encostar-me à direita.", "Acelerar.", "Travar a fundo.", "Ocupar o centro da via."],
+      "correta": 0,
+      "explicacao": "Quem é ultrapassado não pode aumentar a velocidade e deve facilitar a manobra."
+    },
+    {
+      "id": "ult-006", "tema": "ultrapassagens", "capitulo": 8,
+      "pergunta": "Antes de iniciar uma ultrapassagem, devo verificar se:",
+      "opcoes": ["O condutor de trás não começou já a ultrapassar-me.", "Tenho o rádio desligado.", "O carro da frente vai abaixo do limite.", "Tenho os médios ligados."],
+      "correta": 0,
+      "explicacao": "Espelhos primeiro: se alguém atrás já começou a ultrapassar-te, esperas."
+    },
+    {
+      "id": "ult-007", "tema": "ultrapassagens", "capitulo": 8,
+      "pergunta": "O ângulo morto é:",
+      "opcoes": ["A zona à volta do carro que os espelhos não mostram.", "A curva mais apertada de uma estrada.", "O espaço entre dois carros parados.", "A zona iluminada pelos médios."],
+      "correta": 0,
+      "explicacao": "É a zona que não aparece nos espelhos. Verifica-a olhando por cima do ombro antes de mudar de via."
+    },
+    {
+      "id": "ult-008", "tema": "ultrapassagens", "capitulo": 8,
+      "pergunta": "Para virar à esquerda numa via de dois sentidos, devo encostar-me:",
+      "opcoes": ["Ao eixo da via.", "À direita.", "À berma.", "Ao passeio da esquerda."],
+      "correta": 0,
+      "explicacao": "Para virar à esquerda aproximas-te do eixo da via, sinalizas e cedes a quem vem de frente."
+    },
+    {
+      "id": "ult-009", "tema": "ultrapassagens", "capitulo": 8,
+      "pergunta": "A marcha-atrás:",
+      "opcoes": ["É proibida em autoestrada.", "Pode ser feita em qualquer lugar, desde que devagar.", "Só é proibida de noite.", "É permitida na autoestrada, pela berma."],
+      "correta": 0,
+      "explicacao": "Faz-se só quando necessária, devagar, em curta distância, e nunca em autoestrada."
+    },
+    {
+      "id": "ult-010", "tema": "ultrapassagens", "capitulo": 8,
+      "pergunta": "Fazer inversão de marcha numa curva com pouca visibilidade é:",
+      "opcoes": ["Proibido.", "Permitido, se for rápido.", "Permitido com os quatro piscas.", "Permitido de dia."],
+      "correta": 0,
+      "explicacao": "A inversão de marcha é proibida em curvas, lombas e locais com pouca visibilidade, entre outros."
+    },
+    {
+      "id": "ult-011", "tema": "ultrapassagens", "capitulo": 8,
+      "pergunta": "Depois de ultrapassar, volto para a direita quando:",
+      "opcoes": ["Vir o carro ultrapassado no espelho interior, sinalizando antes.", "Tiver passado a traseira do outro carro.", "O outro condutor me fizer sinal de luzes.", "Ainda estiver ao lado dele, para encurtar a manobra."],
+      "correta": 0,
+      "explicacao": "Volta à direita só quando vires o carro ultrapassado no espelho interior, e sinaliza."
+    },
+    {
+      "id": "ult-012", "tema": "ultrapassagens", "capitulo": 8,
+      "pergunta": "O carro à minha frente está a ultrapassar outro. Posso ultrapassá-lo ao mesmo tempo?",
+      "opcoes": ["Não.", "Sim, se houver espaço.", "Sim, fora das localidades.", "Sim, se buzinar antes."],
+      "correta": 0,
+      "explicacao": "É proibido ultrapassar quando o carro da frente está ele próprio a ultrapassar."
+    },
+    {
+      "id": "ult-013", "tema": "ultrapassagens", "capitulo": 8,
+      "pergunta": "Numa passagem de nível, ultrapassar é:",
+      "opcoes": ["Proibido.", "Permitido, se as cancelas estiverem abertas.", "Permitido com boa visibilidade.", "Permitido só a motociclos."],
+      "correta": 0,
+      "explicacao": "É proibido ultrapassar em passagens de nível."
+    },
+    {
+      "id": "ult-014", "tema": "ultrapassagens", "capitulo": 8,
+      "pergunta": "Em filas de trânsito paralelas, a fila da direita anda mais depressa do que a da esquerda. Seguir na minha fila da direita e passar os carros da esquerda é:",
+      "opcoes": ["Permitido: não é ultrapassar, é seguir na minha fila.", "Proibido: é ultrapassar pela direita.", "Permitido só em autoestrada.", "Proibido dentro das localidades."],
+      "correta": 0,
+      "explicacao": "Em filas paralelas, quando a fila da direita anda mais depressa, não estás a ultrapassar: segues na tua fila."
+    },
+    {
+      "id": "ult-015", "tema": "ultrapassagens", "capitulo": 8,
+      "pergunta": "Quero ultrapassar um ciclista, mas não há espaço para deixar 1,5 m. Devo:",
+      "opcoes": ["Esperar atrás dele até haver espaço.", "Ultrapassar devagar, mesmo mais perto.", "Buzinar para ele se encostar.", "Ultrapassar pela direita."],
+      "correta": 0,
+      "explicacao": "Se não há espaço para deixar pelo menos 1,5 m, esperas atrás do ciclista."
+    },
+    {
+      "id": "ult-016", "tema": "ultrapassagens", "capitulo": 8,
+      "pergunta": "A inversão de marcha é proibida:",
+      "opcoes": ["Em autoestradas, pontes, túneis e passagens de nível.", "Só em autoestradas.", "Só de noite.", "Em ruas de sentido único com boa visibilidade apenas."],
+      "correta": 0,
+      "explicacao": "Inversão de marcha: proibida em autoestradas, curvas, lombas, passagens de nível, túneis, pontes e onde a visibilidade for insuficiente."
+    },
+    {
+      "id": "ult-017", "tema": "ultrapassagens", "capitulo": 8,
+      "pergunta": "Para virar à direita, devo:",
+      "opcoes": ["Encostar-me à direita com antecedência, sinalizar e ter cuidado com bicicletas e peões.", "Encostar-me ao eixo da via.", "Virar sem sinalizar se não vier ninguém.", "Fazer a curva o mais aberta possível."],
+      "correta": 0,
+      "explicacao": "Virar à direita: encosta-te à direita com antecedência, sinaliza e cuidado com bicicletas e peões do teu lado."
+    },
+    {
+      "id": "ult-018", "tema": "ultrapassagens", "capitulo": 8,
+      "pergunta": "A marcha-atrás deve ser feita:",
+      "opcoes": ["Só quando necessária, devagar e em curta distância.", "Sempre que der jeito, a qualquer velocidade.", "Apenas com os quatro piscas ligados.", "Em qualquer distância, desde que de dia."],
+      "correta": 0,
+      "explicacao": "Marcha-atrás: só quando necessária, devagar e em curta distância. Nunca em autoestrada."
+    },
+    {
+      "id": "ult-019", "tema": "ultrapassagens", "capitulo": 8,
+      "pergunta": "Qual é a ordem correta para iniciar uma ultrapassagem?",
+      "opcoes": ["Espelhos, pisca da esquerda, ângulo morto e só depois ultrapassar.", "Pisca, ultrapassar e depois espelhos.", "Ultrapassar e só depois sinalizar.", "Buzinar, acelerar e ultrapassar."],
+      "correta": 0,
+      "explicacao": "Espelhos → pisca → ângulo morto → passa decidido(a) → volta à direita e sinaliza."
+    },
+    {
+      "id": "ult-020", "tema": "ultrapassagens", "capitulo": 8,
+      "pergunta": "Em que situação é proibido ultrapassar?",
+      "opcoes": ["Numa lomba sem visibilidade.", "Numa reta com linha descontínua e via livre.", "Um trator a 20 km/h numa reta livre e com linha descontínua.", "Numa via com duas faixas no mesmo sentido."],
+      "correta": 0,
+      "explicacao": "\"Se não vês, não passas.\" Curvas e lombas sem visibilidade são locais onde ultrapassar é proibido."
+    },
+    {
+      "id": "est-001", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "Qual é a diferença entre paragem e estacionamento?",
+      "opcoes": ["Na paragem, o veículo fica imobilizado só o tempo de entrar ou sair gente ou de uma carga breve, com o condutor pronto a arrancar.", "Não há diferença.", "O estacionamento é sempre pago.", "A paragem dura até 15 minutos."],
+      "correta": 0,
+      "explicacao": "Paragem é breve e com o condutor pronto a retomar a marcha. Qualquer outra imobilização (fora do trânsito) é estacionamento."
+    },
+    {
+      "id": "est-002", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "Dentro de uma localidade, a que distância de um cruzamento é proibido parar ou estacionar?",
+      "opcoes": ["A menos de 5 m.", "A menos de 3 m.", "A menos de 10 m.", "A menos de 50 m."],
+      "correta": 0,
+      "explicacao": "A menos de 5 m para um e outro lado de cruzamentos, entroncamentos e rotundas."
+    },
+    {
+      "id": "est-003", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "Antes de uma passadeira, é proibido parar ou estacionar a menos de:",
+      "opcoes": ["5 m", "10 m", "20 m", "25 m"],
+      "correta": 0,
+      "explicacao": "É proibido parar ou estacionar a menos de 5 m antes das passagens para peões."
+    },
+    {
+      "id": "est-004", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "Junto a uma paragem de autocarro, é proibido parar ou estacionar:",
+      "opcoes": ["A menos de 25 m antes do sinal e 5 m depois dele.", "Só em cima da paragem.", "A menos de 50 m para cada lado.", "A menos de 5 m antes e 25 m depois do sinal."],
+      "correta": 0,
+      "explicacao": "A menos de 25 m para trás (antes) e 5 m para a frente (depois) do sinal da paragem."
+    },
+    {
+      "id": "est-005", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "Fora das localidades, é proibido parar ou estacionar a menos de quantos metros de curvas e lombas com visibilidade reduzida?",
+      "opcoes": ["50 m", "20 m", "100 m", "5 m"],
+      "correta": 0,
+      "explicacao": "Fora das localidades, 50 m de cruzamentos, rotundas, curvas e lombas com pouca visibilidade. Truque: 5 · 5 · 25 · 50."
+    },
+    {
+      "id": "est-006", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "Em regra, estaciona-se:",
+      "opcoes": ["Do lado direito, paralelo ao passeio e no sentido da marcha.", "De qualquer lado.", "Em segunda fila, com os quatro piscas.", "Do lado esquerdo, contra o sentido da marcha."],
+      "correta": 0,
+      "explicacao": "O estacionamento faz-se o mais encostado possível à direita, paralelo e no sentido da marcha, salvo sinalização em contrário."
+    },
+    {
+      "id": "est-007", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "Estacionar em segunda fila é:",
+      "opcoes": ["Proibido.", "Permitido até 5 minutos.", "Permitido com os quatro piscas ligados.", "Permitido para cargas e descargas, sem limite."],
+      "correta": 0,
+      "explicacao": "É proibido estacionar em segunda fila. Os quatro piscas não tornam a infração legal."
+    },
+    {
+      "id": "est-008", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "É permitido parar numa ponte ou num túnel?",
+      "opcoes": ["Não, salvo por motivo de trânsito ou avaria.", "Sim, se for rápido.", "Só de noite.", "Sim, com os quatro piscas ligados."],
+      "correta": 0,
+      "explicacao": "É proibido parar ou estacionar em pontes, túneis, passagens de nível e locais com pouca visibilidade."
+    },
+    {
+      "id": "est-009", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "Estaciono a descer, numa rua com passeio. Viro as rodas:",
+      "opcoes": ["Para o passeio.", "Para a estrada.", "Ficam direitas.", "Tanto faz."],
+      "correta": 0,
+      "explicacao": "A descer, as rodas viradas para o passeio fazem o lancil travar o carro se ele se soltar."
+    },
+    {
+      "id": "est-010", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "Estaciono a subir, numa rua com passeio. Viro as rodas:",
+      "opcoes": ["Para fora (para a estrada).", "Para o passeio.", "Ficam direitas.", "Para a berma do lado esquerdo."],
+      "correta": 0,
+      "explicacao": "A subir com passeio: rodas viradas para fora. Se o carro recuar, a roda encosta ao lancil."
+    },
+    {
+      "id": "est-011", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "Antes de abrir a porta do lado da estrada, devo:",
+      "opcoes": ["Verificar pelo espelho e por cima do ombro se não vêm veículos nem bicicletas.", "Abrir rapidamente.", "Buzinar.", "Ligar os quatro piscas e abrir."],
+      "correta": 0,
+      "explicacao": "Abrir a porta sem olhar é uma das causas de acidentes com ciclistas. Truque: abre com a mão direita, para o corpo rodar."
+    },
+    {
+      "id": "est-012", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "Ligar os quatro piscas permite parar num local onde é proibido?",
+      "opcoes": ["Não: servem só para avisar de perigo.", "Sim, até 5 minutos.", "Sim, para cargas e descargas.", "Sim, dentro das localidades."],
+      "correta": 0,
+      "explicacao": "Os quatro piscas não autorizam ninguém a parar onde é proibido. Servem para avisar de avaria, acidente ou trânsito parado de repente."
+    },
+    {
+      "id": "est-013", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "É proibido estacionar a menos de quantos metros de uma passagem de nível?",
+      "opcoes": ["10 m", "5 m", "25 m", "50 m"],
+      "correta": 0,
+      "explicacao": "É proibido estacionar a menos de 10 m das passagens de nível (e em cima delas é proibido até parar)."
+    },
+    {
+      "id": "est-014", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "Deixo o carro imobilizado 2 minutos à porta do café enquanto vou buscar um café. Isto é:",
+      "opcoes": ["Estacionamento.", "Paragem, porque é rápido.", "Paragem, se ligar os quatro piscas.", "Uma manobra permitida em qualquer local."],
+      "correta": 0,
+      "explicacao": "Paragem é só para entrar ou sair gente ou uma carga rápida, com o condutor pronto a arrancar. Ir ao café 2 minutos já é estacionar."
+    },
+    {
+      "id": "est-015", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "Fora das localidades, onde devo estacionar?",
+      "opcoes": ["Na berma, fora da faixa de rodagem.", "Na faixa de rodagem, encostado à direita.", "Em qualquer lugar com os quatro piscas.", "Na faixa de rodagem, do lado esquerdo."],
+      "correta": 0,
+      "explicacao": "Fora das localidades é proibido estacionar na faixa de rodagem: usa a berma."
+    },
+    {
+      "id": "est-016", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "Ao estacionar numa subida, além de virar as rodas, devo:",
+      "opcoes": ["Puxar bem o travão de mão e deixar a 1.ª velocidade engrenada.", "Deixar o carro em ponto morto.", "Deixar a marcha-atrás engrenada.", "Deixar o motor a trabalhar."],
+      "correta": 0,
+      "explicacao": "Travão de mão bem puxado e uma mudança engrenada: 1.ª a subir, marcha-atrás a descer."
+    },
+    {
+      "id": "est-017", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "Parar à frente da entrada de uma garagem, só para deixar sair um passageiro, é:",
+      "opcoes": ["Permitido, porque ali só é proibido estacionar.", "Proibido em qualquer caso.", "Permitido só com os quatro piscas.", "Permitido só de noite."],
+      "correta": 0,
+      "explicacao": "À frente de garagens e entradas de parques é proibido estacionar, mas parar (de forma breve) pode."
+    },
+    {
+      "id": "est-018", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "Dentro das localidades, parar ou estacionar em cima do passeio ou numa pista de bicicletas é:",
+      "opcoes": ["Proibido.", "Permitido se for por pouco tempo.", "Permitido com os quatro piscas.", "Permitido se não houver lugar."],
+      "correta": 0,
+      "explicacao": "É proibido parar e estacionar em passeios, pistas de bicicletas e ilhéus."
+    },
+    {
+      "id": "est-019", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "Estacionar num lugar reservado a pessoas com deficiência, sem ter direito a isso, é:",
+      "opcoes": ["Contraordenação grave, com perda de 2 pontos.", "Contraordenação leve, sem perda de pontos.", "Permitido por 5 minutos.", "Crime."],
+      "correta": 0,
+      "explicacao": "Estacionar em lugar para pessoas com deficiência é contraordenação grave: −2 pontos e coima de 60 € a 300 €."
+    },
+    {
+      "id": "est-020", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "Estaciono numa descida numa estrada sem passeio. Viro as rodas:",
+      "opcoes": ["Para a berma.", "Para o centro da estrada.", "Ficam direitas.", "Para o lado esquerdo."],
+      "correta": 0,
+      "explicacao": "Sem passeio, vira as rodas para a berma: se o carro se soltar, sai da estrada em vez de ir para o trânsito."
+    },
+    {
+      "id": "est-021", "tema": "estacionamento", "capitulo": 9,
+      "pergunta": "Estacionar numa zona de estacionamento pago sem pagar ou fora do tempo pago é:",
+      "opcoes": ["Estacionamento proibido.", "Permitido aos fins de semana, sempre.", "Permitido com os quatro piscas.", "Uma paragem permitida."],
+      "correta": 0,
+      "explicacao": "Em zonas de estacionamento pago, estacionar sem cumprir as regras (sem pagar ou fora do tempo) é estacionamento proibido."
+    },
+    {
+      "id": "alc-001", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Qual é a taxa de álcool no sangue a partir da qual um condutor com carta há 5 anos (não profissional) está em infração?",
+      "opcoes": ["0,5 g/l", "0,2 g/l", "0,8 g/l", "1,2 g/l"],
+      "correta": 0,
+      "explicacao": "Para a maioria dos condutores, o limite é 0,5 g/l."
+    },
+    {
+      "id": "alc-002", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Um condutor com carta há 1 ano acusa 0,3 g/l. Está:",
+      "opcoes": ["Em infração, porque o limite dele é 0,2 g/l.", "Dentro da lei.", "A cometer um crime.", "Em infração só se for condutor profissional."],
+      "correta": 0,
+      "explicacao": "Em regime probatório (3 primeiros anos) o limite é 0,2 g/l. Entre 0,2 e 0,5 g/l é contraordenação grave."
+    },
+    {
+      "id": "alc-003", "tema": "alcool", "capitulo": 10,
+      "pergunta": "A partir de que taxa conduzir com álcool é crime?",
+      "opcoes": ["1,2 g/l", "0,8 g/l", "1,0 g/l", "0,5 g/l"],
+      "correta": 0,
+      "explicacao": "A partir de 1,2 g/l é crime: prisão até 1 ano ou multa, proibição de conduzir de 3 meses a 3 anos e −6 pontos."
+    },
+    {
+      "id": "alc-004", "tema": "alcool", "capitulo": 10,
+      "pergunta": "O que ajuda a baixar a taxa de álcool no sangue?",
+      "opcoes": ["Só o tempo.", "Café forte.", "Um banho frio.", "Comer muito."],
+      "correta": 0,
+      "explicacao": "Café, banho, comer ou pastilhas não aceleram nada. Só o tempo elimina o álcool."
+    },
+    {
+      "id": "alc-005", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Recusar fazer o teste de álcool quando a polícia o pede:",
+      "opcoes": ["É crime de desobediência.", "É um direito do condutor.", "Dá apenas uma coima leve.", "Só é punido em regime probatório."],
+      "correta": 0,
+      "explicacao": "Recusar o teste do \"balão\" é crime de desobediência. Nunca compensa."
+    },
+    {
+      "id": "alc-006", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Uma taxa de 0,6 g/l num condutor com carta há 10 anos é:",
+      "opcoes": ["Contraordenação grave.", "Contraordenação muito grave.", "Crime.", "Permitido."],
+      "correta": 0,
+      "explicacao": "Para um condutor normal, de 0,5 a menos de 0,8 g/l é grave: 250 € a 1250 €, inibição de 1 a 12 meses e −3 pontos."
+    },
+    {
+      "id": "alc-007", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Uma taxa de 0,9 g/l num condutor com carta há 10 anos é:",
+      "opcoes": ["Contraordenação muito grave.", "Contraordenação grave.", "Crime.", "Contraordenação leve."],
+      "correta": 0,
+      "explicacao": "De 0,8 a menos de 1,2 g/l é muito grave: 500 € a 2500 €, inibição de 2 a 24 meses e −5 pontos."
+    },
+    {
+      "id": "alc-008", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Um condutor em regime probatório acusa 0,6 g/l. Comete:",
+      "opcoes": ["Contraordenação muito grave.", "Contraordenação grave.", "Crime.", "Nenhuma infração."],
+      "correta": 0,
+      "explicacao": "Em regime probatório e profissionais, de 0,5 a menos de 1,2 g/l já é muito grave (−5 pontos)."
+    },
+    {
+      "id": "alc-009", "tema": "alcool", "capitulo": 10,
+      "pergunta": "O álcool, mesmo em pouca quantidade:",
+      "opcoes": ["Aumenta o tempo de reação e dá falsa confiança.", "Melhora os reflexos.", "Não tem efeito em quem está habituado.", "Só afeta a visão à noite."],
+      "correta": 0,
+      "explicacao": "O álcool torna-te mais lento e, ao mesmo tempo, mais confiante: a pior combinação ao volante."
+    },
+    {
+      "id": "alc-010", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Tomei um antialérgico que dá sonolência. Devo:",
+      "opcoes": ["Ler o folheto e evitar conduzir se afetar a atenção.", "Conduzir com as janelas abertas.", "Beber um café e conduzir.", "Conduzir mais devagar do que o normal."],
+      "correta": 0,
+      "explicacao": "Alguns medicamentos afetam a condução. Lê o folheto e pergunta ao médico ou farmacêutico."
+    },
+    {
+      "id": "alc-011", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Qual destes é um sinal de cansaço ao volante?",
+      "opcoes": ["Bocejar e não te lembrares dos últimos quilómetros.", "Ter fome.", "Ouvir música.", "Ter sede."],
+      "correta": 0,
+      "explicacao": "Bocejos, olhos pesados, desvios na faixa e \"brancas\" são sinais para parar e descansar."
+    },
+    {
+      "id": "alc-012", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Em viagens longas, deves fazer uma pausa:",
+      "opcoes": ["De 2 em 2 horas, mais ou menos.", "Só quando acabar o combustível.", "Só se fores com crianças.", "De 5 em 5 horas."],
+      "correta": 0,
+      "explicacao": "A recomendação é parar cerca de 15 minutos a cada 2 horas de condução."
+    },
+    {
+      "id": "alc-013", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Sinto os olhos a pesar e já bocejei várias vezes. A melhor solução é:",
+      "opcoes": ["Parar num local seguro e fazer uma sesta de 15 a 20 minutos.", "Abrir a janela e continuar.", "Beber um café e acelerar para chegar mais cedo.", "Aumentar o volume do rádio."],
+      "correta": 0,
+      "explicacao": "Com um sinal de cansaço, para num local seguro. Uma sesta de 15 a 20 minutos resolve mais do que café e janela aberta."
+    },
+    {
+      "id": "alc-014", "tema": "alcool", "capitulo": 10,
+      "pergunta": "O uso do telemóvel durante a condução é permitido:",
+      "opcoes": ["Com sistema de mãos-livres ou auricular, sem pegar no aparelho.", "Só para ler mensagens.", "Em filas de trânsito parado.", "Quando estou parado no semáforo."],
+      "correta": 0,
+      "explicacao": "É proibido usar o telemóvel a conduzir, salvo mãos-livres ou auricular que não obrigue a pegar no aparelho. Parado no semáforo também conta."
+    },
+    {
+      "id": "alc-015", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Conduzir com o telemóvel na mão é:",
+      "opcoes": ["Contraordenação grave: 250 € a 1250 € e −3 pontos.", "Contraordenação leve, só com coima.", "Permitido se for uma chamada curta.", "Crime."],
+      "correta": 0,
+      "explicacao": "Telemóvel na mão é contraordenação grave: 250 € a 1250 € e perda de 3 pontos."
+    },
+    {
+      "id": "alc-016", "tema": "alcool", "capitulo": 10,
+      "pergunta": "A 50 km/h, se olhar 3 segundos para o telemóvel, ando \"às cegas\" cerca de:",
+      "opcoes": ["Mais de 40 metros.", "5 metros.", "10 metros.", "Menos de 1 metro."],
+      "correta": 0,
+      "explicacao": "A 50 km/h, em 3 segundos andas mais de 40 metros sem olhar para a estrada."
+    },
+    {
+      "id": "alc-017", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Qual destes condutores tem um limite de álcool de 0,2 g/l, mesmo com carta há muitos anos?",
+      "opcoes": ["Um motorista de táxi ou TVDE em serviço.", "Um condutor de ligeiro particular com 10 anos de carta.", "Um motociclista com 5 anos de carta.", "Nenhum: o limite de 0,2 g/l é só para carta nova."],
+      "correta": 0,
+      "explicacao": "O limite de 0,2 g/l aplica-se também a táxi, TVDE, pesados, transporte de crianças, mercadorias perigosas e veículos de socorro."
+    },
+    {
+      "id": "alc-018", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Com quantos pontos começa um condutor na carta por pontos?",
+      "opcoes": ["12", "10", "15", "20"],
+      "correta": 0,
+      "explicacao": "Começas com 12 pontos. Ganhas +3 a cada 3 anos sem infrações graves, até um máximo de 15."
+    },
+    {
+      "id": "alc-019", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Um condutor fica com 0 pontos. O que acontece?",
+      "opcoes": ["Perde a carta e espera 2 anos para a voltar a tirar.", "Faz uma formação de segurança rodoviária.", "Repete só a prova teórica.", "Paga uma coima e recupera os pontos."],
+      "correta": 0,
+      "explicacao": "Com 0 pontos perdes a carta. Com 4 ou 5 pontos há formação obrigatória; com 1 a 3 repetes a prova teórica."
+    },
+    {
+      "id": "alc-020", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Um condutor fica com 2 pontos na carta. Tem de:",
+      "opcoes": ["Repetir a prova teórica do exame.", "Entregar a carta por 2 anos.", "Fazer apenas uma formação de segurança rodoviária.", "Nada, só perde a carta com 0 pontos."],
+      "correta": 0,
+      "explicacao": "Com 1 a 3 pontos repetes a prova teórica. Com 4 ou 5 pontos fazes formação obrigatória."
+    },
+    {
+      "id": "alc-021", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Não parar num sinal STOP é uma contraordenação:",
+      "opcoes": ["Muito grave, com perda de 4 pontos.", "Leve, só com coima.", "Grave, com perda de 2 pontos.", "Sem perda de pontos."],
+      "correta": 0,
+      "explicacao": "Não parar no STOP, passar o vermelho, pisar a linha contínua e não parar quando um agente manda: muito grave, −4 pontos."
+    },
+    {
+      "id": "alc-022", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Os efeitos de drogas (estupefacientes) na condução:",
+      "opcoes": ["Podem durar muitas horas depois do consumo.", "Desaparecem ao fim de 15 minutos.", "Não afetam quem está habituado.", "Só contam se houver acidente."],
+      "correta": 0,
+      "explicacao": "Conduzir sob influência de drogas é proibido e pode ser crime. Os efeitos podem durar muitas horas."
+    },
+    {
+      "id": "alc-023", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Juntar medicamentos que dão sono com álcool:",
+      "opcoes": ["Multiplica os efeitos de ambos.", "Anula os efeitos do álcool.", "Não tem efeito na condução.", "Ajuda a manter a atenção."],
+      "correta": 0,
+      "explicacao": "Juntar medicamentos e álcool multiplica os efeitos. Lê sempre o folheto."
+    },
+    {
+      "id": "alc-024", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Bebi ontem à noite e dormi 3 horas. De manhã:",
+      "opcoes": ["Posso ainda acusar álcool, porque o corpo elimina pouco por hora.", "Já estou de certeza abaixo do limite.", "Um café elimina o que resta.", "Basta tomar um banho frio para conduzir."],
+      "correta": 0,
+      "explicacao": "Mito: \"Dormi 3 horas, já estou bem.\" O corpo elimina pouco álcool por hora. De manhã ainda podes acusar."
+    },
+    {
+      "id": "alc-025", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Um crime rodoviário (por exemplo, álcool a partir de 1,2 g/l) faz perder:",
+      "opcoes": ["6 pontos.", "2 pontos.", "4 pontos.", "Nenhum ponto."],
+      "correta": 0,
+      "explicacao": "Crime rodoviário: pena de multa ou prisão, proibição de conduzir de 3 meses a 3 anos e −6 pontos."
+    },
+    {
+      "id": "alc-026", "tema": "alcool", "capitulo": 10,
+      "pergunta": "Uma contraordenação grave, além da coima, pode dar:",
+      "opcoes": ["Inibição de conduzir de 1 mês a 1 ano e perda de pontos.", "Só a coima.", "Prisão.", "Inibição de conduzir de 3 a 5 anos."],
+      "correta": 0,
+      "explicacao": "Leve: só coima. Grave: inibição de 1 mês a 1 ano e −2 pontos (−3 em alguns casos). Muito grave: 2 meses a 2 anos e −4."
+    },
+    {
+      "id": "seg-001", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "O cinto de segurança é obrigatório:",
+      "opcoes": ["Para o condutor e todos os passageiros, à frente e atrás.", "Só nos bancos da frente.", "Só fora das localidades.", "Só para o condutor."],
+      "correta": 0,
+      "explicacao": "Todos os ocupantes usam cinto, em qualquer lugar e em qualquer via. Sem cinto: 120 € a 600 €."
+    },
+    {
+      "id": "seg-002", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Uma criança com 8 anos e 125 cm de altura viaja num carro. Deve usar:",
+      "opcoes": ["Um sistema de retenção homologado, adequado ao peso e à altura.", "Só o cinto normal.", "Nada, se for atrás.", "Só o cinto, se for no banco da frente."],
+      "correta": 0,
+      "explicacao": "Crianças com menos de 12 anos e menos de 135 cm usam um sistema de retenção homologado e adequado."
+    },
+    {
+      "id": "seg-003", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Uma cadeirinha virada para trás pode ir no banco da frente se:",
+      "opcoes": ["O airbag do passageiro estiver desativado.", "A viagem for curta.", "A criança estiver a dormir.", "O carro tiver mais de 10 anos."],
+      "correta": 0,
+      "explicacao": "Com o airbag ligado, a cadeirinha virada para trás no banco da frente é muito perigosa e proibida."
+    },
+    {
+      "id": "seg-004", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Os médios (luzes de cruzamento) são obrigatórios:",
+      "opcoes": ["Do anoitecer ao amanhecer, nos túneis e com visibilidade insuficiente.", "Só à noite fora das localidades.", "Só com chuva.", "Só em autoestrada."],
+      "correta": 0,
+      "explicacao": "Médios: de noite, em túneis e sempre que a visibilidade seja insuficiente (nevoeiro, chuva intensa)."
+    },
+    {
+      "id": "seg-005", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Os máximos devem ser desligados:",
+      "opcoes": ["Quando me cruzo com outro veículo ou sigo atrás de outro.", "Nunca, de noite.", "Só dentro das localidades.", "Só quando chove."],
+      "correta": 0,
+      "explicacao": "Os máximos encandeiam. Usa-os de noite em vias sem iluminação e desliga-os ao cruzar ou ao seguir outro veículo."
+    },
+    {
+      "id": "seg-006", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "A luz de nevoeiro traseira deve ser usada:",
+      "opcoes": ["Só com nevoeiro ou visibilidade muito reduzida.", "Sempre que chove.", "À noite, para ser mais visível.", "Sempre em autoestrada."],
+      "correta": 0,
+      "explicacao": "A luz de nevoeiro traseira encandeia quem vem atrás. Só com visibilidade muito reduzida."
+    },
+    {
+      "id": "seg-007", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Na autoestrada, circulo normalmente:",
+      "opcoes": ["Na via mais à direita livre, e uso as outras para ultrapassar.", "Na via da esquerda.", "Na via do meio.", "Em qualquer via, à minha escolha."],
+      "correta": 0,
+      "explicacao": "Circula-se pela via mais à direita livre. As da esquerda servem para ultrapassar."
+    },
+    {
+      "id": "seg-008", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Em aquaplanagem (o volante fica \"leve\" e o carro flutua na água), devo:",
+      "opcoes": ["Tirar o pé do acelerador e segurar o volante direito, sem travar a fundo.", "Travar a fundo.", "Virar o volante com força.", "Acelerar para sair da água."],
+      "correta": 0,
+      "explicacao": "Tira o pé do acelerador, segura o volante direito e não trava a fundo: deixa os pneus voltarem a agarrar."
+    },
+    {
+      "id": "seg-009", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Tenho uma avaria na estrada. O que faço antes de sair do carro?",
+      "opcoes": ["Vestir o colete refletor.", "Colocar o triângulo.", "Ligar para a seguradora.", "Abrir o capô."],
+      "correta": 0,
+      "explicacao": "Quatro piscas ligados e colete vestido antes de sair, para seres visto. Depois o triângulo."
+    },
+    {
+      "id": "seg-010", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "O triângulo de pré-sinalização deve ser colocado:",
+      "opcoes": ["A pelo menos 30 m do veículo, visível a pelo menos 100 m.", "A 10 m do veículo.", "A 200 m do veículo.", "Encostado à traseira do carro."],
+      "correta": 0,
+      "explicacao": "Deve ser colocado a pelo menos 30 m do veículo e ficar visível a pelo menos 100 m."
+    },
+    {
+      "id": "seg-011", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Na autoestrada é proibido:",
+      "opcoes": ["Fazer marcha-atrás e inversão de marcha.", "Ultrapassar.", "Circular a 100 km/h.", "Usar a via da direita."],
+      "correta": 0,
+      "explicacao": "Marcha-atrás, inversão de marcha e paragem (salvo avaria) são proibidas na autoestrada."
+    },
+    {
+      "id": "seg-012", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Passei a minha saída na autoestrada. Devo:",
+      "opcoes": ["Seguir até à saída seguinte.", "Fazer marcha-atrás pela berma.", "Parar na berma e esperar.", "Fazer inversão de marcha com os quatro piscas."],
+      "correta": 0,
+      "explicacao": "Marcha-atrás e inversão de marcha são proibidas na autoestrada. Segue até à saída seguinte."
+    },
+    {
+      "id": "seg-013", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Condução defensiva significa:",
+      "opcoes": ["Antecipar os erros dos outros e manter espaço para reagir.", "Conduzir sempre devagar.", "Buzinar a quem erra.", "Ter sempre prioridade."],
+      "correta": 0,
+      "explicacao": "Olhar longe, manter distância, fazer-te ver e assumir que os outros erram: é condução defensiva."
+    },
+    {
+      "id": "seg-014", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Levar uma criança ao colo de um adulto no carro é:",
+      "opcoes": ["Proibido e perigoso: num choque ninguém a consegue segurar.", "Permitido em viagens curtas.", "Permitido se o adulto tiver cinto.", "Permitido no banco de trás."],
+      "correta": 0,
+      "explicacao": "Uma criança ao colo é como não ter cinto: num choque a 50 km/h, o peso dela multiplica-se."
+    },
+    {
+      "id": "seg-015", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Tive uma avaria na autoestrada e encostei à berma. Onde devem ficar os ocupantes?",
+      "opcoes": ["Fora do carro, pelo lado direito, atrás das guardas de segurança.", "Dentro do carro, com o cinto posto.", "Na berma, junto ao carro.", "Na faixa de rodagem, a sinalizar com os braços."],
+      "correta": 0,
+      "explicacao": "Sai pelo lado direito, com colete, e fica atrás das guardas de segurança, nunca na berma junto ao carro."
+    },
+    {
+      "id": "seg-016", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Num túnel, devo:",
+      "opcoes": ["Acender os médios, aumentar a distância e não parar, salvo emergência.", "Circular com os máximos.", "Parar se quiser ver o mapa.", "Desligar as luzes se o túnel estiver iluminado."],
+      "correta": 0,
+      "explicacao": "Nos túneis: médios acesos (haja ou não iluminação), distância maior e nunca parar a não ser em emergência."
+    },
+    {
+      "id": "seg-017", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "O trânsito parou dentro de um túnel e a espera vai ser longa. Devo:",
+      "opcoes": ["Desligar o motor.", "Manter o motor a trabalhar e acelerar de vez em quando.", "Sair do carro e caminhar até à saída.", "Ligar os máximos."],
+      "correta": 0,
+      "explicacao": "Se o trânsito parar dentro do túnel e a espera for longa, desliga o motor."
+    },
+    {
+      "id": "seg-018", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Porque são perigosas as primeiras chuvas depois de um período seco?",
+      "opcoes": ["Porque o óleo e o pó no piso fazem uma película escorregadia.", "Porque a água arrefece os travões.", "Porque os limpa-vidros não funcionam.", "Não são mais perigosas do que as outras."],
+      "correta": 0,
+      "explicacao": "As primeiras chuvas são as piores: o óleo e o pó no piso fazem uma película escorregadia. Aumenta a distância para o dobro."
+    },
+    {
+      "id": "seg-019", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Com nevoeiro, usar os máximos:",
+      "opcoes": ["Piora a visibilidade.", "Melhora muito a visibilidade.", "É obrigatório.", "Só é proibido dentro das localidades."],
+      "correta": 0,
+      "explicacao": "Com nevoeiro usa médios e luz de nevoeiro, velocidade baixa e segue as marcas da direita. Os máximos pioram a visibilidade."
+    },
+    {
+      "id": "seg-020", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Com vento forte, tenho de ter especial cuidado:",
+      "opcoes": ["Ao sair de túneis, em pontes e ao ultrapassar pesados.", "Só nas localidades.", "Só quando estou parado.", "Só em descidas."],
+      "correta": 0,
+      "explicacao": "Com vento, cuidado ao sair de túneis, em pontes e ao ultrapassar pesados. Segura o volante com as duas mãos."
+    },
+    {
+      "id": "seg-021", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Os quatro piscas (luzes de perigo) usam-se:",
+      "opcoes": ["Em avaria, acidente ou quando o trânsito para de repente à minha frente.", "Para poder estacionar em segunda fila.", "Para agradecer a outro condutor.", "Sempre que chove."],
+      "correta": 0,
+      "explicacao": "Quatro piscas: avaria, acidente ou trânsito parado de repente à tua frente. Não autorizam paragens proibidas."
+    },
+    {
+      "id": "seg-022", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Na condução defensiva, devo olhar para a frente:",
+      "opcoes": ["10 a 15 segundos à frente, não só para o carro da frente.", "Só para o carro da frente.", "Só para os espelhos.", "1 a 2 metros à frente do capô."],
+      "correta": 0,
+      "explicacao": "Olha longe: 10 a 15 segundos à frente. Assim antecipas o que vai acontecer."
+    },
+    {
+      "id": "seg-023", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Para sair da autoestrada, devo:",
+      "opcoes": ["Sinalizar cedo e travar já na via de desaceleração.", "Travar na via da direita antes da saída.", "Sair sem sinalizar.", "Travar na via da esquerda."],
+      "correta": 0,
+      "explicacao": "Para sair, sinaliza cedo e trava já na via de desaceleração, para não atrapalhar quem segue na autoestrada."
+    },
+    {
+      "id": "seg-024", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Quais destes utilizadores estão proibidos de circular na autoestrada?",
+      "opcoes": ["Peões, bicicletas e ciclomotores.", "Motociclos de 600 cm³.", "Ligeiros com reboque.", "Autocarros."],
+      "correta": 0,
+      "explicacao": "Na autoestrada é proibida a circulação de peões, bicicletas e ciclomotores."
+    },
+    {
+      "id": "seg-025", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Em caso de avaria ou acidente, qual é a ordem certa?",
+      "opcoes": ["Quatro piscas, colete vestido, triângulo, pessoas em local seguro e 112 se houver feridos.", "Triângulo, quatro piscas, colete e 112.", "Sair do carro, ligar à seguradora e depois o colete.", "112, triângulo e só depois os quatro piscas."],
+      "correta": 0,
+      "explicacao": "1. Quatro piscas · 2. colete antes de sair · 3. triângulo (30 m / 100 m) · 4. pessoas em local seguro · 5. 112 se houver feridos."
+    },
+    {
+      "id": "seg-026", "tema": "seguranca", "capitulo": 11,
+      "pergunta": "Os máximos (luzes de estrada) usam-se:",
+      "opcoes": ["De noite, em vias sem iluminação, sem encandear os outros.", "Dentro das localidades iluminadas.", "Com nevoeiro.", "Nos túneis."],
+      "correta": 0,
+      "explicacao": "Máximos: de noite, em vias sem iluminação. Desliga ao cruzar ou ao seguir outro veículo."
+    },
+    {
+      "id": "mec-001", "tema": "mecanica", "capitulo": 12,
+      "pergunta": "Acende-se uma luz vermelha no painel durante a marcha. Devo:",
+      "opcoes": ["Parar assim que for seguro e verificar.", "Ignorar até à próxima revisão.", "Acelerar para chegar mais depressa.", "Continuar e ir à oficina no próximo mês."],
+      "correta": 0,
+      "explicacao": "Vermelho = problema sério (óleo, temperatura, travões, bateria). Para em segurança, como num semáforo."
+    },
+    {
+      "id": "mec-002", "tema": "mecanica", "capitulo": 12,
+      "pergunta": "A profundidade mínima legal do piso dos pneus é:",
+      "opcoes": ["1,6 mm", "1 mm", "3 mm", "0,8 mm"],
+      "correta": 0,
+      "explicacao": "1,6 mm. Os pneus têm indicadores de desgaste (TWI) nos sulcos."
+    },
+    {
+      "id": "mec-003", "tema": "mecanica", "capitulo": 12,
+      "pergunta": "A pressão dos pneus deve ser verificada:",
+      "opcoes": ["Com os pneus frios.", "Logo após uma viagem longa.", "Só na inspeção.", "Com o carro em andamento."],
+      "correta": 0,
+      "explicacao": "Mede-se a frio. Os valores estão no manual, no pilar da porta ou na tampa do depósito."
+    },
+    {
+      "id": "mec-004", "tema": "mecanica", "capitulo": 12,
+      "pergunta": "O nível do óleo do motor verifica-se:",
+      "opcoes": ["Com o motor parado e o carro em terreno plano.", "Com o motor a trabalhar.", "Só na oficina.", "Com o carro numa subida."],
+      "correta": 0,
+      "explicacao": "Motor parado (de preferência frio) e carro nivelado. A vareta deve marcar entre o mínimo e o máximo."
+    },
+    {
+      "id": "mec-005", "tema": "mecanica", "capitulo": 12,
+      "pergunta": "Uma luz azul no painel indica:",
+      "opcoes": ["Máximos ligados.", "Avaria no motor.", "Pouco combustível.", "Pressão do óleo baixa."],
+      "correta": 0,
+      "explicacao": "Azul só há um: os máximos. Verde = luzes e piscas a funcionar. Amarelo = aviso. Vermelho = perigo."
+    },
+    {
+      "id": "mec-006", "tema": "mecanica", "capitulo": 12,
+      "pergunta": "Se o pedal do travão fica \"esponjoso\" e vai muito ao fundo, pode ser:",
+      "opcoes": ["Ar ou falta de líquido no sistema de travagem.", "Normal em dias frios.", "Pneus com pressão alta.", "Óleo do motor a mais."],
+      "correta": 0,
+      "explicacao": "Pedal mole é sinal de problema no circuito de travagem. Vai à oficina sem demora."
+    },
+    {
+      "id": "mec-007", "tema": "mecanica", "capitulo": 12,
+      "pergunta": "Com o motor quente, abrir a tampa do depósito do líquido de refrigeração:",
+      "opcoes": ["É perigoso: pode projetar líquido a ferver.", "É seguro.", "Ajuda a arrefecer o motor.", "É obrigatório para verificar o nível."],
+      "correta": 0,
+      "explicacao": "O sistema está sob pressão. Verifica o nível com o motor frio e nunca abras a tampa a quente."
+    },
+    {
+      "id": "mec-008", "tema": "mecanica", "capitulo": 12,
+      "pergunta": "Um ligeiro de passageiros novo faz a primeira inspeção periódica:",
+      "opcoes": ["Ao fim de 4 anos.", "Ao fim de 2 anos.", "Ao fim de 8 anos.", "Ao fim de 1 ano."],
+      "correta": 0,
+      "explicacao": "Primeira inspeção aos 4 anos, depois aos 6 e aos 8, e a partir daí todos os anos."
+    },
+    {
+      "id": "mec-009", "tema": "mecanica", "capitulo": 12,
+      "pergunta": "Um ligeiro de passageiros com 10 anos faz a inspeção periódica:",
+      "opcoes": ["Todos os anos.", "De 2 em 2 anos.", "De 4 em 4 anos.", "Já não precisa de inspeção."],
+      "correta": 0,
+      "explicacao": "Inspeção aos 4, 6 e 8 anos. Depois dos 8 anos, todos os anos."
+    },
+    {
+      "id": "mec-010", "tema": "mecanica", "capitulo": 12,
+      "pergunta": "Qual destes hábitos poupa combustível?",
+      "opcoes": ["Antecipar as travagens e manter a pressão dos pneus correta.", "Andar em mudanças baixas a rotação alta.", "Levar peso extra na bagageira.", "Usar sempre o ar condicionado no máximo."],
+      "correta": 0,
+      "explicacao": "Antecipar, mudar cedo, pneus bem cheios, menos peso e desligar o motor em paragens longas reduzem o consumo."
+    },
+    {
+      "id": "mec-011", "tema": "mecanica", "capitulo": 12,
+      "pergunta": "Os pneus do mesmo eixo devem ser:",
+      "opcoes": ["Do mesmo tipo.", "De qualquer tipo.", "Um novo e outro gasto, para equilibrar.", "De medidas diferentes, para melhor aderência."],
+      "correta": 0,
+      "explicacao": "No mesmo eixo, os pneus devem ser iguais. Diferentes desequilibram a travagem e a aderência."
+    },
+    {
+      "id": "mec-012", "tema": "mecanica", "capitulo": 12,
+      "pergunta": "Uma luz amarela ou laranja no painel (por exemplo, ABS ou avaria no motor) significa:",
+      "opcoes": ["Atenção: devo ir à oficina em breve.", "Parar imediatamente e desligar o motor.", "Que está tudo a funcionar bem.", "Que os máximos estão ligados."],
+      "correta": 0,
+      "explicacao": "É como um semáforo: vermelho para, amarelo atenção (oficina em breve), verde segue."
+    },
+    {
+      "id": "mec-013", "tema": "mecanica", "capitulo": 12,
+      "pergunta": "Acende-se a luz vermelha da pressão do óleo em andamento. Devo:",
+      "opcoes": ["Parar em segurança e desligar o motor.", "Continuar até casa.", "Acelerar para aumentar a pressão.", "Ignorar se o motor não fizer barulho."],
+      "correta": 0,
+      "explicacao": "Sem pressão de óleo o motor pode gripar. Para e verifica."
+    },
+    {
+      "id": "mec-014", "tema": "mecanica", "capitulo": 12,
+      "pergunta": "Sai fumo azulado do escape. Isto pode indicar:",
+      "opcoes": ["Um problema com o óleo do motor.", "Que o motor está frio, é normal.", "Pneus com pouca pressão.", "Que a bateria está carregada."],
+      "correta": 0,
+      "explicacao": "Fumo azulado e a luz vermelha do óleo são sinais de problema com o óleo do motor."
+    },
+    {
+      "id": "mec-015", "tema": "mecanica", "capitulo": 12,
+      "pergunta": "Qual destes documentos NÃO é obrigatório ter contigo ao conduzir?",
+      "opcoes": ["A fatura da última revisão na oficina.", "A carta de condução.", "O comprovativo do seguro obrigatório.", "O Documento Único Automóvel ou certificado de matrícula."],
+      "correta": 0,
+      "explicacao": "Tens de ter: carta, identificação, DUA/certificado de matrícula, seguro e, quando aplicável, a ficha da inspeção."
+    },
+    {
+      "id": "mec-016", "tema": "mecanica", "capitulo": 12,
+      "pergunta": "O carro \"puxa\" para um lado e os pneus têm desgaste irregular. Devo verificar:",
+      "opcoes": ["Os pneus (pressão e estado) e levar o carro à oficina.", "O nível do óleo.", "As escovas do limpa-vidros.", "A bateria."],
+      "correta": 0,
+      "explicacao": "Desgaste irregular e carro a puxar para um lado são sinais de problema nos pneus."
+    },
+    {
+      "id": "mec-017", "tema": "mecanica", "capitulo": 12,
+      "pergunta": "Que objetos de segurança devem estar sempre dentro do carro?",
+      "opcoes": ["Colete refletor e triângulo de pré-sinalização.", "Extintor e corrente de neve.", "Lanterna e mapa.", "Macaco e cabos de bateria."],
+      "correta": 0,
+      "explicacao": "O colete refletor e o triângulo devem ir dentro do carro, juntamente com os documentos."
+    },
+    {
+      "id": "mec-018", "tema": "mecanica", "capitulo": 12,
+      "pergunta": "Numa paragem longa (por exemplo, à espera de alguém), para poupar combustível devo:",
+      "opcoes": ["Desligar o motor.", "Deixar o motor a trabalhar.", "Acelerar de vez em quando.", "Ligar o ar condicionado."],
+      "correta": 0,
+      "explicacao": "Condução ecológica: desliga o motor em paragens longas."
+    },
+    {
+      "id": "soc-001", "tema": "socorros", "capitulo": 13,
+      "pergunta": "Num acidente, a sequência correta é:",
+      "opcoes": ["Proteger, alertar, socorrer.", "Socorrer, alertar, proteger.", "Alertar, socorrer, proteger.", "Socorrer, proteger, alertar."],
+      "correta": 0,
+      "explicacao": "PAS: primeiro Proteger o local, depois Alertar (112), depois Socorrer."
+    },
+    {
+      "id": "soc-002", "tema": "socorros", "capitulo": 13,
+      "pergunta": "O número europeu de emergência é:",
+      "opcoes": ["112", "115", "911", "117"],
+      "correta": 0,
+      "explicacao": "112, gratuito, a partir de qualquer telemóvel."
+    },
+    {
+      "id": "soc-003", "tema": "socorros", "capitulo": 13,
+      "pergunta": "Ao ligar para o 112, a informação mais importante a dar primeiro é:",
+      "opcoes": ["O local exato do acidente.", "A marca dos carros.", "O nome das vítimas.", "O nome da seguradora."],
+      "correta": 0,
+      "explicacao": "Onde é: estrada, quilómetro, sentido, pontos de referência. Sem local, a ajuda não chega."
+    },
+    {
+      "id": "soc-004", "tema": "socorros", "capitulo": 13,
+      "pergunta": "Uma vítima está inconsciente mas respira normalmente. Deves:",
+      "opcoes": ["Colocá-la em posição lateral de segurança, se não houver suspeita de lesão grave na coluna e souberes fazê-lo.", "Sentá-la.", "Dar-lhe água.", "Deitá-la de barriga para cima com a cabeça elevada."],
+      "correta": 0,
+      "explicacao": "A posição lateral de segurança mantém as vias respiratórias livres. Vigia a respiração até chegar ajuda."
+    },
+    {
+      "id": "soc-005", "tema": "socorros", "capitulo": 13,
+      "pergunta": "Um motociclista ferido está no chão, consciente, de capacete. Deves:",
+      "opcoes": ["Não tirar o capacete e mantê-lo imóvel.", "Tirar-lhe logo o capacete.", "Levantá-lo para ver se anda.", "Dar-lhe água."],
+      "correta": 0,
+      "explicacao": "Tirar o capacete pode agravar uma lesão na coluna. Só se não respirar, e por quem sabe, de preferência a duas pessoas."
+    },
+    {
+      "id": "soc-006", "tema": "socorros", "capitulo": 13,
+      "pergunta": "Deves mover uma vítima de um carro acidentado:",
+      "opcoes": ["Só se houver perigo imediato, como fogo.", "Sempre, o mais depressa possível.", "Nunca, em nenhum caso.", "Só se ela pedir."],
+      "correta": 0,
+      "explicacao": "Mover uma vítima pode agravar lesões. Só com perigo imediato (fogo, risco de atropelamento)."
+    },
+    {
+      "id": "soc-007", "tema": "socorros", "capitulo": 13,
+      "pergunta": "Para parar uma hemorragia forte num braço, deves:",
+      "opcoes": ["Fazer compressão direta e firme sobre a ferida com um pano limpo.", "Lavar com álcool.", "Deixar sangrar para limpar.", "Pôr gelo diretamente na ferida."],
+      "correta": 0,
+      "explicacao": "Compressão direta e firme sobre a ferida é a primeira medida."
+    },
+    {
+      "id": "soc-008", "tema": "socorros", "capitulo": 13,
+      "pergunta": "Uma vítima consciente pede água. Deves:",
+      "opcoes": ["Não lhe dar de beber nem de comer.", "Dar água à vontade.", "Dar café para a manter acordada.", "Dar um pouco de álcool para a acalmar."],
+      "correta": 0,
+      "explicacao": "Não dês nada a beber ou comer: pode precisar de cirurgia ou engasgar-se."
+    },
+    {
+      "id": "soc-009", "tema": "socorros", "capitulo": 13,
+      "pergunta": "Para proteger o local de um acidente, deves:",
+      "opcoes": ["Sinalizar com quatro piscas, colete e triângulo, e desligar os motores.", "Ficar no meio da estrada a mandar parar os carros.", "Ligar os máximos para os outros condutores.", "Mover logo os carros acidentados."],
+      "correta": 0,
+      "explicacao": "Proteger é evitar um segundo acidente: sinalizar, desligar motores, afastar curiosos."
+    },
+    {
+      "id": "soc-010", "tema": "socorros", "capitulo": 13,
+      "pergunta": "Uma queimadura ligeira na mão deve ser tratada primeiro com:",
+      "opcoes": ["Água fria corrente durante vários minutos.", "Manteiga.", "Gelo diretamente na pele.", "Pasta de dentes."],
+      "correta": 0,
+      "explicacao": "Água fria corrente arrefece a queimadura. Nada de manteiga, pomadas ou gelo direto."
+    },
+    {
+      "id": "soc-011", "tema": "socorros", "capitulo": 13,
+      "pergunta": "Durante a chamada para o 112, quando posso desligar?",
+      "opcoes": ["Só quando o operador me disser.", "Logo depois de dizer o local.", "Quando ouvir a sirene.", "Ao fim de 1 minuto."],
+      "correta": 0,
+      "explicacao": "Não desligues até te dizerem. Do outro lado vão orientar-te."
+    },
+    {
+      "id": "soc-012", "tema": "socorros", "capitulo": 13,
+      "pergunta": "Porque não devo correr logo para as vítimas sem proteger o local?",
+      "opcoes": ["Porque pode acontecer um segundo acidente, com mais vítimas, incluindo eu.", "Porque é proibido tocar nas vítimas.", "Porque tenho de esperar pela polícia.", "Porque primeiro tenho de tirar fotografias."],
+      "correta": 0,
+      "explicacao": "Não saltes o P: correr para as vítimas sem proteger o local pode transformar um acidente em dois."
+    },
+    {
+      "id": "soc-013", "tema": "socorros", "capitulo": 13,
+      "pergunta": "Enquanto espero pela ajuda, como devo tratar uma vítima consciente?",
+      "opcoes": ["Mantê-la quente com uma manta ou casaco e falar com ela.", "Dar-lhe de comer.", "Obrigá-la a levantar-se e andar.", "Deixá-la sozinha e ir buscar ajuda a pé."],
+      "correta": 0,
+      "explicacao": "Não mexas nas vítimas sem perigo imediato. Mantém-nas quentes e fala com elas."
+    },
+    {
+      "id": "soc-014", "tema": "socorros", "capitulo": 13,
+      "pergunta": "Ao ligar para o 112, que informação devo dar além do local?",
+      "opcoes": ["O que aconteceu, quantas vítimas e como estão, e que perigos há.", "Só a matrícula do meu carro.", "O meu número de contribuinte.", "Apenas o meu nome."],
+      "correta": 0,
+      "explicacao": "Diz: onde, o quê (tipo de acidente e veículos), quantas vítimas e como estão, e perigos (fogo, combustível, pessoas presas)."
+    },
+    {
+      "id": "soc-015", "tema": "socorros", "capitulo": 13,
+      "pergunta": "Depois de colocar uma vítima em posição lateral de segurança, devo:",
+      "opcoes": ["Inclinar-lhe a cabeça para trás e vigiar a respiração.", "Dar-lhe água.", "Sentá-la ao fim de 5 minutos.", "Deixá-la sozinha."],
+      "correta": 0,
+      "explicacao": "Na posição lateral de segurança, inclina a cabeça para trás para manter as vias respiratórias livres e vigia a respiração."
+    },
+    {
+      "id": "mot-001", "tema": "mota", "capitulo": 16,
+      "pergunta": "Na prova teórica de mota (A1, A2 ou A), sem carta B, quantas perguntas tens e quantas podes errar?",
+      "opcoes": ["40 perguntas, 4 erros.", "30 perguntas, 3 erros.", "50 perguntas, 5 erros.", "10 perguntas, 1 erro."],
+      "correta": 0,
+      "explicacao": "Sem carta B: 40 perguntas em 40 minutos (30 comuns + 10 de mota), com pelo menos 36 certas."
+    },
+    {
+      "id": "mot-002", "tema": "mota", "capitulo": 16,
+      "pergunta": "Já tens carta B e vais tirar a A2. Na teórica respondes a:",
+      "opcoes": ["10 perguntas específicas de mota.", "30 perguntas.", "Nenhuma: estás dispensado(a).", "40 perguntas."],
+      "correta": 0,
+      "explicacao": "Quem tem B responde só às 10 específicas de mota, em 10 minutos, com no máximo 1 erro."
+    },
+    {
+      "id": "mot-003", "tema": "mota", "capitulo": 16,
+      "pergunta": "Numa rotunda de duas vias, de mota, quero sair na 3.ª saída. Devo:",
+      "opcoes": ["Ir por dentro e passar para a direita depois da 2.ª saída.", "Ir pela via da direita, como as bicicletas.", "Ir pela berma.", "Ir pela via da direita só se a mota tiver menos de 125 cm³."],
+      "correta": 0,
+      "explicacao": "A exceção da via da direita não abrange motociclos. Segues as regras dos automóveis."
+    },
+    {
+      "id": "mot-004", "tema": "mota", "capitulo": 16,
+      "pergunta": "As luzes de cruzamento (médios) numa mota devem ir acesas:",
+      "opcoes": ["Sempre, de dia e de noite.", "Só de noite.", "Só em autoestrada.", "Só com chuva."],
+      "correta": 0,
+      "explicacao": "Na mota, circulas sempre com os médios acesos, de dia e de noite."
+    },
+    {
+      "id": "mot-005", "tema": "mota", "capitulo": 16,
+      "pergunta": "A idade mínima de um passageiro de motociclo é:",
+      "opcoes": ["7 anos.", "5 anos.", "12 anos.", "16 anos."],
+      "correta": 0,
+      "explicacao": "É proibido transportar passageiros com menos de 7 anos em motociclos. O passageiro leva capacete e pés nos apoios."
+    },
+    {
+      "id": "mot-006", "tema": "mota", "capitulo": 16,
+      "pergunta": "Numa travagem forte em piso seco e a direito, o travão que mais trava é:",
+      "opcoes": ["O da frente.", "O de trás.", "Os dois travam igual.", "Depende da mota."],
+      "correta": 0,
+      "explicacao": "Ao travar, o peso passa para a frente. O travão dianteiro faz a maior parte do trabalho, mas usas sempre os dois."
+    },
+    {
+      "id": "mot-007", "tema": "mota", "capitulo": 16,
+      "pergunta": "Para virar a mota a mais de uns 30 km/h, empurras o punho do lado para onde queres virar. Isto chama-se:",
+      "opcoes": ["Contraesterço.", "Derrapagem controlada.", "Travagem combinada.", "Contravolante."],
+      "correta": 0,
+      "explicacao": "O contraesterço inclina a mota: empurrar o punho direito faz a mota inclinar e virar à direita."
+    },
+    {
+      "id": "mot-008", "tema": "mota", "capitulo": 16,
+      "pergunta": "Qual destas superfícies é mais escorregadia para uma mota?",
+      "opcoes": ["Marcas rodoviárias e tampas de esgoto molhadas.", "Asfalto seco.", "Betão rugoso.", "Asfalto novo e seco."],
+      "correta": 0,
+      "explicacao": "Tinta, metal, carris, folhas, gravilha e gasóleo ficam muito escorregadios, sobretudo com água."
+    },
+    {
+      "id": "mot-009", "tema": "mota", "capitulo": 16,
+      "pergunta": "Nos exercícios a baixa velocidade e no desvio de obstáculo, deves olhar:",
+      "opcoes": ["Para onde queres ir, à frente.", "Para o cone mais próximo.", "Para o pneu da frente.", "Para o obstáculo."],
+      "correta": 0,
+      "explicacao": "A mota vai para onde olhas. Olhar para o obstáculo leva-te até ele."
+    },
+    {
+      "id": "mot-010", "tema": "mota", "capitulo": 16,
+      "pergunta": "A categoria A2 permite conduzir motociclos com potência máxima de:",
+      "opcoes": ["35 kW", "11 kW", "Sem limite", "50 kW"],
+      "correta": 0,
+      "explicacao": "A2: até 35 kW. A1: até 125 cm³ e 11 kW. A: qualquer motociclo."
+    },
+    {
+      "id": "mot-011", "tema": "mota", "capitulo": 16,
+      "pergunta": "Qual é a idade mínima para a carta A1?",
+      "opcoes": ["16 anos.", "18 anos.", "14 anos.", "20 anos."],
+      "correta": 0,
+      "explicacao": "A1: 16 anos. A2: 18 anos. A: 24 anos (ou 20 com 2 anos de A2)."
+    },
+    {
+      "id": "mot-012", "tema": "mota", "capitulo": 16,
+      "pergunta": "Que equipamento é obrigatório por lei para condutor e passageiro de mota?",
+      "opcoes": ["Capacete homologado e bem apertado.", "Só luvas.", "Casaco com proteções.", "Botas acima do tornozelo."],
+      "correta": 0,
+      "explicacao": "A lei obriga ao capacete. Luvas, casaco, calças e botas são fortemente recomendados (e a escola costuma exigi-los no exame)."
+    },
+    {
+      "id": "mot-013", "tema": "mota", "capitulo": 16,
+      "pergunta": "Em curva e em piso molhado, de mota, devo travar:",
+      "opcoes": ["Com mais suavidade e antes de inclinar.", "Com força, só com o travão da frente.", "Só com o travão de trás, a fundo.", "Já inclinado(a) na curva."],
+      "correta": 0,
+      "explicacao": "Em curva e em piso molhado, trava com mais suavidade e antes de inclinar."
+    },
+    {
+      "id": "mot-014", "tema": "mota", "capitulo": 16,
+      "pergunta": "De mota, ao circular perto de um camião, devo:",
+      "opcoes": ["Não ficar ao lado dele, no ângulo morto, e ultrapassar decidido(a).", "Ficar ao lado dele para ganhar abrigo do vento.", "Colar-me à traseira dele.", "Buzinar continuamente."],
+      "correta": 0,
+      "explicacao": "Na mota cabes no ângulo morto de um carro ou camião. Faz-te ver: não fiques ao lado de um pesado."
+    },
+    {
+      "id": "mot-015", "tema": "mota", "capitulo": 16,
+      "pergunta": "Com a carta A1, posso circular em autoestrada?",
+      "opcoes": ["Sim, com o limite de 120 km/h.", "Não, nunca.", "Sim, mas só até 90 km/h.", "Só com passageiro."],
+      "correta": 0,
+      "explicacao": "Motociclos acima de 50 cm³ podem circular em autoestrada, com o limite de 120 km/h."
+    }
+  ]
+}
