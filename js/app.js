@@ -204,7 +204,7 @@
       '<a class="card-link" href="#/revisao"><div class="ic">🔁</div><div><h3>Revisão de erros' + (nErros ? '<span class="pill-count">' + nErros + '</span>' : '') + '</h3><p class="muted">Repete as que falhaste até acertares</p></div><span class="seta">›</span></a>' +
       '<a class="card-link" href="#/progresso"><div class="ic">📊</div><div><h3>O meu progresso</h3><p class="muted">Acerto por tema e histórico de exames</p></div><span class="seta">›</span></a>' +
       '</div>' +
-      '<div class="card card-amarelo instalar" id="card-instalar"' + (pedidoInstalar ? '' : ' hidden') + '>' +
+      '<div class="card card-amarelo instalar" id="card-instalar"' + (jaInstalada() ? ' hidden' : '') + '>' +
       '<span style="font-size:1.8rem" aria-hidden="true">📲</span><p><b>Instala a app</b><br>Abre num toque e funciona sem internet.</p>' +
       '<button class="btn btn-primary btn-pequeno" id="btn-instalar">Instalar</button></div>' +
       '<div class="card card-azul"><b>💡 Truque de memória</b><p class="small" style="margin:6px 0 0">Triângulo = Tem cuidado. Círculo = Cumpre. Quadrado = Quer informar. Orla vermelha = perigo ou proibição; azul = obrigação ou informação.</p></div>' +
@@ -716,13 +716,39 @@
     var c = document.getElementById('card-instalar');
     if (c) c.hidden = true;
   });
+  function jaInstalada() {
+    return (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+  }
   function instalar() {
-    if (!pedidoInstalar) return;
-    pedidoInstalar.prompt();
-    pedidoInstalar.userChoice.finally(function () {
+    if (pedidoInstalar) {
+      var ev = pedidoInstalar;
       pedidoInstalar = null;
-      var c = document.getElementById('card-instalar'); if (c) c.hidden = true;
-    });
+      ev.prompt();
+      return;
+    }
+    var ua = navigator.userAgent || '';
+    var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    var android = /Android/i.test(ua);
+    var appInterna = /FBAN|FBAV|Instagram|Line\/|WhatsApp|TikTok|Messenger/i.test(ua);
+    var texto;
+    if (appInterna) {
+      texto = 'Estás a ver a página dentro de outra app (Instagram, Facebook, WhatsApp…), que não deixa instalar.\n\n' +
+        'Toca no menu ⋮ ou ··· e escolhe “Abrir no navegador” (Chrome' + (ios ? ' ou Safari' : '') + '). Depois volta a tocar em Instalar.';
+    } else if (ios) {
+      texto = 'No iPhone ou iPad, abre esta página no Safari e:\n\n' +
+        '1. Toca no botão Partilhar (o quadrado com a seta para cima).\n' +
+        '2. Escolhe “Adicionar ao ecrã principal”.\n' +
+        '3. Toca em “Adicionar”.\n\nA app fica com ícone próprio no ecrã.';
+    } else if (android) {
+      texto = 'No Chrome do telemóvel:\n\n' +
+        '1. Toca no menu ⋮ (canto superior direito).\n' +
+        '2. Escolhe “Instalar app” ou “Adicionar ao ecrã principal”.\n' +
+        '3. Confirma em “Instalar”.\n\nA app fica com ícone próprio no ecrã.';
+    } else {
+      texto = 'No Chrome do computador, clica no ícone de instalar à direita da barra de endereço, ' +
+        'ou abre o menu ⋮ e escolhe “Transmitir, guardar e partilhar” → “Instalar página como app”.';
+    }
+    confirmar('Instalar a app', texto, 'Percebi', false);
   }
   if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
     window.addEventListener('load', function () {

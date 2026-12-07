@@ -74,7 +74,7 @@ Depois abre `http://localhost:8000`.
 
 **Netlify:** arrasta a pasta do projeto para app.netlify.com/drop, ou liga o repositório (o `netlify.toml` já está configurado, sem build).
 
-Os caminhos são relativos, por isso funciona em subpastas. Para instalar: no Chrome, abre o link e usa o botão **Instalar** na página inicial (ou o ícone de instalar na barra de endereço / menu ⋮ → *Instalar app*).
+Os caminhos são relativos, por isso funciona em subpastas. Para instalar: abre o link e toca em **Instalar** na página inicial. Se o navegador deixar, abre logo a janela de instalação; se não, a app mostra os passos para Android (Chrome, menu ⋮), iPhone (Safari, Partilhar → Adicionar ao ecrã principal) ou computador. Se o link for aberto dentro do Instagram, Facebook ou WhatsApp, a app pede para abrir primeiro no navegador. O cartão desaparece quando a app já está instalada.
 
 ### Atualizar a app depois de publicada
 

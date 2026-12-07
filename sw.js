@@ -1,7 +1,7 @@
 /* Carta à Primeira · service worker
    Guarda a app no dispositivo para funcionar sem internet.
    Ao mudar ficheiros ou perguntas, aumenta o número da VERSAO para os telemóveis atualizarem. */
-var VERSAO = 'cp-v1';
+var VERSAO = 'cp-v2';
 var FICHEIROS = [
   './',
   'index.html',
